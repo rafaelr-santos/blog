@@ -1,1 +1,216 @@
-/* css styles */
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..900;1,8..60,300..900&family=Source+Sans+3:wght@400;600;700&display=swap');
+
+/* ============================================================
+   Color & font tokens
+============================================================ */
+:root {
+  --clr-bg:      #faf7f0;
+  --clr-surface: #f1ece0;
+  --clr-text:    #2a2622;
+  --clr-muted:   rgba(42, 38, 34, 0.48);
+  --clr-accent:  #a63a1e;
+  --clr-border:  rgba(42, 38, 34, 0.1);
+
+  --font-serif: 'Source Serif 4', Charter, 'Bitstream Charter', Georgia, Cambria, serif;
+  --font-sans:  'Source Sans 3', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono:  ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+}
+
+/* ============================================================
+   Base
+============================================================ */
+body {
+  background-color: var(--clr-bg) !important;
+  color: var(--clr-text) !important;
+  font-family: ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+a {
+  color: var(--clr-accent);
+  text-decoration: underline;
+  text-decoration-color: rgba(166, 58, 30, 0.3);
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  color: var(--clr-accent);
+  text-decoration-color: rgba(166, 58, 30, 0.8);
+}
+
+/* ============================================================
+   Navbar
+============================================================ */
+.navbar {
+  background-color: var(--clr-bg) !important;
+  border-bottom: 1px solid var(--clr-border) !important;
+  box-shadow: none !important;
+  padding: 0.85rem 0;
+}
+
+.navbar-brand {
+  font-family: var(--font-serif) !important;
+  font-weight: 400 !important;
+  font-size: 1.15rem;
+  color: var(--clr-text) !important;
+  letter-spacing: 0;
+}
+
+.navbar .nav-link {
+  color: var(--clr-text) !important;
+  font-size: 0.88rem;
+  text-decoration: none;
+}
+
+.navbar .nav-link:hover {
+  color: var(--clr-accent) !important;
+}
+
+/* ============================================================
+   Title / hero banner
+============================================================ */
+.quarto-title-banner {
+  background-color: var(--clr-surface) !important;
+  background-image: none !important;
+  border-bottom: 1px solid var(--clr-border);
+  padding: 2.75rem 0 2.25rem;
+}
+
+.quarto-title-banner .title,
+.quarto-title-banner h1 {
+  font-family: var(--font-serif) !important;
+  font-weight: 400 !important;
+  color: var(--clr-text) !important;
+  letter-spacing: -0.01em;
+}
+
+.quarto-title-banner .subtitle,
+.quarto-title-banner p {
+  color: var(--clr-muted) !important;
+  font-family: var(--font-sans) !important;
+  font-size: 1rem;
+}
+
+/* ============================================================
+   Post listing (feed / default type)
+============================================================ */
+.quarto-listing {
+  margin-top: 1.5rem;
+}
+
+div.quarto-post {
+  border: none !important;
+  border-bottom: 1px solid var(--clr-border) !important;
+  border-radius: 0 !important;
+  padding: 1.5rem 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transition: none !important;
+}
+
+div.quarto-post:last-child {
+  border-bottom: none !important;
+}
+
+div.quarto-post:hover {
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+div.quarto-post h3,
+div.quarto-post .listing-title {
+  font-family: var(--font-sans) !important;
+  font-weight: 700 !important;
+  font-size: 1.15rem !important;
+  color: var(--clr-text) !important;
+}
+
+div.quarto-post a.listing-title:hover,
+div.quarto-post h3 a:hover {
+  color: var(--clr-accent) !important;
+  text-decoration: underline;
+  text-decoration-color: rgba(166, 58, 30, 0.35);
+}
+
+div.quarto-post .listing-date {
+  color: var(--clr-muted);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+}
+
+div.quarto-post .listing-description {
+  color: var(--clr-muted);
+  font-size: 0.92rem;
+  margin-top: 0.2rem;
+}
+
+div.quarto-post .quarto-reading-time {
+  color: var(--clr-muted);
+  font-size: 0.78rem;
+}
+
+/* ============================================================
+   Category badges
+============================================================ */
+div.listing-categories {
+  margin-top: 0.35rem;
+}
+
+.quarto-category {
+  background-color: transparent !important;
+  color: var(--clr-muted) !important;
+  border: none !important;
+  border-radius: 0 !important;
+  font-size: 0.72rem !important;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0 0.1rem !important;
+}
+
+.quarto-category:hover {
+  color: var(--clr-accent) !important;
+  background-color: transparent !important;
+}
+
+/* ============================================================
+   Post / article content
+============================================================ */
+h1 {
+  font-family: var(--font-serif) !important;
+  font-weight: 400 !important;
+}
+
+h2, h3, h4, h5, h6 {
+  font-family: var(--font-sans) !important;
+  font-weight: 700 !important;
+  color: var(--clr-accent);
+}
+
+/* Inline code */
+code:not(pre code) {
+  background-color: var(--clr-surface);
+  color: var(--clr-text);
+  border-radius: 3px;
+  padding: 0.1em 0.32em;
+  font-size: 0.86em;
+  font-family: var(--font-mono);
+  opacity: 0.9;
+}
+
+/* Code blocks */
+pre {
+  background-color: var(--clr-surface) !important;
+  border: 1px solid var(--clr-border);
+  border-radius: 6px;
+}
+
+/* ============================================================
+   Page body background (fills full viewport)
+============================================================ */
+#quarto-content,
+.quarto-container,
+.page-layout-full {
+  background-color: var(--clr-bg) !important;
+}

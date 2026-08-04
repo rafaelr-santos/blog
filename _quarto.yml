@@ -5,18 +5,20 @@ project:
 website:
   title: "scripts"
   navbar:
+    background: light
+    left:
+      - text: "scripts"
+        href: index.qmd
     right:
-      - about.qmd
+      - text: "About"
+        href: about.qmd
       - icon: github
         href: https://github.com/
       - icon: twitter
         href: https://twitter.com
+
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: cosmo
     css: styles.css
-
-
-
+    toc: false
