@@ -1,0 +1,13 @@
+# Opções aplicadas a todos os artigos desta pasta.
+
+# Guarda o resultado do código em _freeze/ e só reexecuta quando o .qmd muda.
+freeze: auto
+
+author: "Rafael Ribeiro"
+published-title: "Data do trabalho"
+toc: true
+toc-title: "Neste artigo"
+number-sections: false
+html-math-method: mathjax
+code-fold: true
+code-summary: "Ver código"

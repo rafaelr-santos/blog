@@ -1,0 +1,44 @@
+---
+title: "Título do artigo"
+description: "Uma frase que aparece na lista de artigos."
+date: "2026-01-01"
+categories: [estatística]
+# draft: true   # descomente para esconder o artigo do site publicado
+---
+
+Copie esta pasta para `artigos/nome-do-artigo/` e edite. Pastas que começam com `_` não são publicadas.
+
+## Equações
+
+No texto, $X \sim N(\mu, \sigma^2)$. Em destaque e com referência (@eq-media):
+
+$$
+\bar{X} = \frac{1}{n}\sum_{i=1}^{n} X_i
+$$ {#eq-media}
+
+## Código e gráficos
+
+```{r}
+#| label: fig-exemplo
+#| fig-cap: "Legenda da figura."
+#| message: false
+source("../../R/tema.R")
+ggplot(cars, aes(speed, dist)) +
+  geom_point(colour = cores[["azul"]]) +
+  labs(x = "Velocidade", y = "Distância")
+```
+
+A @fig-exemplo é numerada automaticamente.
+
+## Teoremas e notas
+
+::: {#thm-exemplo}
+## Nome do teorema
+Enunciado.
+:::
+
+::: {.proof}
+Demonstração.
+:::
+
+Uma nota de rodapé.^[Texto da nota.]

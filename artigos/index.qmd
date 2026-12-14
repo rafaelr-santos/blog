@@ -1,0 +1,15 @@
+---
+title: "Artigos"
+subtitle: "Notas de estudo, pequenas análises e textos sobre o que eu quiser pensar por escrito."
+author: ""
+toc: false
+listing:
+  id: lista-artigos
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: false
+  fields: [date, title, description, categories, reading-time]
+---

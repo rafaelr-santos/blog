@@ -1,0 +1,223 @@
+/*-- scss:defaults --*/
+$web-font-path: "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap";
+
+$creme:   #FFF8EE;
+$tinta:   #191919;
+$amarelo: #FFC53D;
+$coral:   #FF5A5A;
+$verde:   #0FA88F;
+$azul:    #2D5BFF;
+$apagado: #5C564D;
+$linha:   #E9DFCF;
+
+$body-bg: $creme;
+$body-color: $tinta;
+$primary: $azul;
+$link-color: $azul;
+$link-decoration: underline;
+
+$display: "Bricolage Grotesque", system-ui, sans-serif;
+$font-family-sans-serif: "Source Serif 4", Georgia, serif;
+$headings-font-family: $display;
+$headings-font-weight: 700;
+$headings-color: $tinta;
+$font-size-root: 18px;
+$line-height-base: 1.6;
+
+$navbar-bg: $creme;
+$navbar-fg: $tinta;
+$navbar-hl: $azul;
+$footer-bg: $tinta;
+$footer-fg: $creme;
+$toc-color: $azul;
+
+$code-bg: #F8EEDC;
+$code-color: $tinta;
+$code-block-bg: #F8EEDC;
+
+/*-- scss:rules --*/
+@import url("#{$web-font-path}");
+
+html { scroll-padding-top: 5rem; }
+a { text-underline-offset: .18em; text-decoration-thickness: .07em; }
+:focus-visible { outline: 3px solid $azul; outline-offset: 3px; }
+h1, h2, h3, h4 { text-wrap: balance; letter-spacing: -.015em; }
+
+/* Navegação ------------------------------------------------ */
+.navbar {
+  font-family: $display;
+  border-bottom: 2px solid $tinta;
+  padding: .6rem 0;
+  .navbar-container { max-width: 68rem; padding: 0 1.5rem; }
+  .navbar-title { font-weight: 700; font-size: 1.05rem; }
+  .nav-link { text-decoration: none; font-size: .95rem; font-weight: 500; }
+  .nav-link:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+}
+
+footer.footer .nav-footer {
+  font-family: $display;
+  font-size: .9rem;
+  padding: 1.75rem max(1.5rem, calc((100% - 65rem) / 2));
+  a, .nav-link { color: $creme !important; }
+}
+
+/* Página inicial ------------------------------------------- */
+.faixa { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+
+#quarto-content > .abertura {
+  padding: clamp(2.5rem, 6vw, 5rem) 0 clamp(2rem, 4vw, 3.5rem);
+  h1 {
+    font-size: clamp(1.2rem, 6.8vw, 5.4rem);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -.035em;
+    margin: 0;
+  }
+}
+
+#quarto-content > .permanencia { padding-top: 0; }
+#quarto-content > .apresentacao {
+  padding-top: clamp(2rem, 4vw, 3.5rem);
+  p { font-size: clamp(1.1rem, 1.6vw, 1.3rem); max-width: 36em; margin: 0; }
+}
+// Brincadeira com os títulos: o que talvez venha (riscado), o que está em curso (apagado) e o que já é
+.titulos {
+  > * { display: block; width: fit-content; }
+  small { font-size: .42em; font-weight: 600; letter-spacing: -.01em; white-space: nowrap; }
+  .em-curso { color: rgba($tinta, .42); }
+  .sonho {
+    position: relative;
+    color: rgba($tinta, .24);
+    text-decoration: none;
+    // um risco só, atravessando também o "(???)"
+    &::after { content: ""; position: absolute; left: -.08em; right: -.08em; top: 54%; height: .07em; background: $coral; }
+  }
+}
+
+.permanencia {
+  margin: 0;
+  .painel {
+    position: relative;
+    height: clamp(230px, 38vh, 400px);
+    border-block: 2px solid $tinta;
+    overflow: hidden;
+  }
+  svg { display: block; width: 100%; height: 100%; }
+  .no-curso { fill: $amarelo; }
+  .evadiu   { fill: $coral; }
+  .concluiu { fill: $azul; }
+  .rotulo {
+    position: absolute;
+    font: 700 clamp(.95rem, 2.4vw, 1.8rem)/1 $display;
+    letter-spacing: -.02em;
+  }
+  .r-evadiu   { top: 10%; right: 4%; }
+  .r-no-curso { top: 62%; left: 6%; }
+  .r-concluiu { bottom: 8%; right: 4%; color: #fff; }
+}
+
+#quarto-content > .secao {
+  padding-top: clamp(3.5rem, 7vw, 6rem);
+  &:last-of-type { padding-bottom: 5rem; }
+  h2 { font-size: clamp(1.9rem, 3.6vw, 2.7rem); border: 0; margin: 0 0 2rem; padding: 0; }
+  h3 { font-size: 1.35rem; margin: 0 0 .5rem; }
+  > h3, > section > h3 { margin-top: 3rem; margin-bottom: 1.25rem; }
+}
+
+.projeto {
+  max-width: 44rem;
+  margin-bottom: 2.75rem;
+  p { margin-bottom: .6rem; }
+  .quando { color: $apagado; margin-right: 1.25rem; }
+}
+
+.trajetoria dl {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 44rem);
+  column-gap: 2rem;
+  margin: 0;
+  dt { grid-column: 1; font-weight: 400; color: $apagado; padding-top: 1rem; }
+  dd { grid-column: 2; margin: 0; p { margin: 0; } }
+  dt + dd { padding-top: 1rem; }
+  dt + dd strong { font-family: $display; font-size: 1.08rem; line-height: 1.35; }
+}
+
+.botao {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: .6rem 1.2rem;
+  font: 600 1rem/1.3 $display;
+  color: $tinta;
+  background: $amarelo;
+  border: 2px solid $tinta;
+  border-radius: 8px;
+  text-decoration: none;
+  &:hover { background: $tinta; color: $creme; }
+}
+
+/* Lista de artigos ----------------------------------------- */
+div.quarto-post {
+  border: 0;
+  border-top: 2px solid $tinta;
+  padding: 1.4rem 0;
+  margin: 0;
+  .listing-title { font-size: 1.5rem; margin: 0 0 .35rem; a { font-weight: 700; color: $tinta; text-decoration: none; } a:hover { color: $azul; text-decoration: underline; } }
+  .listing-description, .listing-description p { margin: 0; }
+  .listing-description a, .metadata a { color: inherit; text-decoration: none; }
+  .metadata { font-size: .88rem; color: $apagado; }
+}
+.quarto-listing-category-title, .quarto-listing-category { font-family: $display; }
+div.quarto-post .listing-categories, .quarto-title .quarto-categories { margin-top: .6rem; }
+#title-block-header .quarto-category, div.quarto-post .listing-categories .listing-category {
+  font-family: $display;
+  font-size: .8rem;
+  color: $tinta;
+  border: 1.5px solid $tinta;
+  border-radius: 99px;
+  padding: .1rem .7rem;
+  text-transform: none;
+  a { color: inherit; text-decoration: none; }
+}
+
+/* Artigos -------------------------------------------------- */
+#title-block-header {
+  margin-top: 2.5rem;
+  .title { font-size: clamp(2.3rem, 5vw, 3.6rem); font-weight: 800; line-height: 1.02; letter-spacing: -.03em; }
+  .subtitle, .description { font-size: 1.15rem; color: $apagado; }
+  .quarto-title-meta-heading { font-family: $display; text-transform: none; }
+  .quarto-title-meta { margin-top: 1rem; }
+}
+main.content {
+  h2 { border: 0; font-size: 1.75rem; margin-top: 2.75rem; }
+  h3 { font-size: 1.3rem; margin-top: 2rem; }
+}
+#quarto-margin-sidebar { padding-top: 3rem; }
+#TOC { font-family: $display; font-size: .85rem; a { text-decoration: none; } }
+figure figcaption, .table-caption, caption { color: $apagado; font-size: .88rem; }
+.math.display { display: block; overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }
+table { font-variant-numeric: tabular-nums; }
+.quarto-float:has(table) figure > div, .cell-output-display:has(> table) { overflow-x: auto; }
+
+// Esquema de dois andares (Graça sobre Natureza): ::: {.andares} com dois ::: {.andar}
+.andares {
+  max-width: 30rem;
+  margin: 1.75rem auto;
+  border: 2px solid $tinta;
+  text-align: center;
+  .andar { padding: 1rem 1.25rem; background: $amarelo; }
+  .andar + .andar { border-top: 2px solid $tinta; background: $creme; }
+  strong { font-family: $display; }
+  p { margin: 0; }
+}
+blockquote.blockquote { color: $tinta; font-size: 1.15rem; border-left: 0; padding: 0 1.5rem; font-style: italic; }
+
+@media (max-width: 600px) {
+  .trajetoria dl {
+    display: block;
+    dt { padding-top: 1.4rem; }
+    dt + dd { padding-top: 0; }
+  }
+  .navbar .navbar-brand-container { max-width: none; margin-left: 0; }
+  .navbar .navbar-title { font-size: 1rem; }
+  main.content table { font-size: .82rem; }
+}

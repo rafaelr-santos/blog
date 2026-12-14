@@ -1,24 +1,47 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - index.qmd
+    - artigos/**/index.qmd
+  resources:
+    - favicon.svg
 
 website:
-  title: "scripts"
+  title: "Rafael Ribeiro"
+  description: "Estatístico na Comvest/Unicamp. Pesquisa, trajetória e artigos pessoais."
+  site-url: https://rafaelr-santos.github.io/blog
+  favicon: favicon.svg
+  open-graph: true
   navbar:
     background: light
-    left:
-      - text: "scripts"
-        href: index.qmd
+    search: false
     right:
-      - text: "About"
-        href: about.qmd
-      - icon: github
-        href: https://github.com/
-      - icon: twitter
-        href: https://twitter.com
+      - text: "Pesquisa"
+        href: index.qmd#pesquisa
+      - text: "Trajetória"
+        href: index.qmd#trajetoria
+      - text: "Artigos"
+        href: artigos/index.qmd
+  page-footer:
+    border: false
+    left: "Rafael Ribeiro, Campinas, SP"
+    right:
+      - text: "Lattes"
+        href: http://lattes.cnpq.br/6649735339483914
+      - text: "ORCID"
+        href: https://orcid.org/0000-0003-0329-4342
+      - text: "LinkedIn"
+        href: https://www.linkedin.com/in/rafael-ribeiro-b809aa162/
+      - text: "GitHub"
+        href: https://github.com/rafaelr-santos
+
+lang: pt-BR
+language:
+  listing-page-minutes-compact: "{0} min"
 
 format:
   html:
-    theme: cosmo
-    css: styles.css
+    theme: [cosmo, tema.scss]
     toc: false
+    highlight-style: github

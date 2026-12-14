@@ -1,0 +1,130 @@
+---
+title: "Primeiro ano, evasão e tempo de permanência nos cursos de exatas da Unicamp"
+description: "Como o desempenho nas disciplinas do primeiro ano se relaciona com evadir, concluir e quanto tempo isso leva, em 25 cursos."
+date: "2022-09-10"
+categories: [análise de sobrevivência, educação]
+image: sobrevivencia_computacao.png
+lightbox: true
+---
+
+Todo estudante que entra na universidade sai dela em algum momento, formado ou não. Este artigo trata das duas perguntas que vêm daí: por qual das portas ele sai e quanto tempo leva. O interesse principal está no primeiro ano: o que o desempenho nas primeiras disciplinas diz sobre o resto do percurso?
+
+O texto é baseado no pôster que preparei com o Prof. Rafael Pimentel Maia para o 26º SINAPE (Gramado, setembro de 2026), a partir da minha iniciação científica, financiada pela FAPESP (processo 2021/06544-9) e concluída em setembro de 2022.
+
+## Dados
+
+Os dados vêm da Comvest, que organiza o vestibular, e da Diretoria Acadêmica (DAC) da Unicamp. Eles reúnem as respostas ao questionário socioeconômico da inscrição, as notas do vestibular, o histórico escolar e a situação do vínculo de cada estudante.
+
+A análise considera quem ingressou entre 2012 e 2018 em 25 cursos das áreas de exatas, engenharias e tecnológicas. Fiquei com o primeiro ingresso de cada pessoa e retirei quem deixou em branco alguma das perguntas do questionário usadas como critério, o que resulta em 9.790 estudantes. No fim do acompanhamento, no primeiro semestre de 2022, 4.380 tinham concluído o curso, 2.871 tinham evadido e 2.539 ainda não tinham um desfecho.
+
+**Evasão** é o encerramento do vínculo com o curso de ingresso sem a conclusão, exceto por óbito. Trocar de curso dentro da própria Unicamp, portanto, também conta como evasão.
+
+A medida central de desempenho é a **taxa de aprovação no primeiro ano**: o número de disciplinas com aprovação dividido pelo total de aprovações, reprovações e desistências naquele ano.
+
+## Métodos
+
+### Riscos competitivos em tempo discreto
+
+Concluir e evadir são riscos competitivos: quem passa por um não passa mais pelo outro. Como a permanência é contada em semestres, o tempo $T$ é discreto. Para o desfecho $J=j$, com $j=1$ para conclusão e $j=2$ para evasão, o risco no semestre $t$ é
+
+$$
+\lambda_{j}(t\mid\vec{x})=P(T=t,\,J=j\mid T\geq t,\,\vec{x}),
+$$
+
+isto é, a probabilidade de o desfecho $j$ ocorrer no semestre $t$ para quem chegou até ele. Usei um modelo logito multinomial, em que a categoria de referência é continuar no curso:
+
+$$
+\lambda_{j}(t\mid\vec{x})=\frac{\exp(\gamma_{jt}+\vec{\beta}_{j}^{\,\prime}\vec{x})}{1+\sum_{k=1}^{2}\exp(\gamma_{kt}+\vec{\beta}_{k}^{\,\prime}\vec{x})}.
+$$
+
+O termo $\gamma_{jt}$ é o risco de base, livre em cada semestre, e $\vec{\beta}_{j}$ mede a associação das covariáveis com o desfecho $j$. Ajustei um modelo para cada curso, porque cada um tem duração e dinâmica próprias.
+
+O acompanhamento de cada curso vai até 1,5 vez o tempo previsto no currículo. Quem passou desse limite foi censurado nele.
+
+### Seleção de variáveis
+
+Todos os modelos incluem o semestre e o ano de ingresso. As demais variáveis entraram uma a uma, enquanto reduziam o BIC. Entre as candidatas estavam sexo, idade, etnia, local de residência, tipo e setor do ensino médio, renda familiar, ocupação e escolaridade da mãe, notas do vestibular, taxa de aprovação e proporção de disciplinas obrigatórias no primeiro ano. Avaliei o ajuste pelos resíduos de Cox-Snell.
+
+### O que as curvas mostram
+
+São dois tipos de curva, que respondem a perguntas diferentes:
+
+- A **incidência acumulada**, $F_{j}(t)=P(T\leq t,\,J=j)$, é a proporção de ingressantes que já teve o desfecho $j$ até o semestre $t$. Aqui ela é estimada diretamente dos dados, sem covariáveis.
+- A **sobrevivência de cada risco**, $S_{j}(t\mid\vec{x})=\exp\{-\sum_{s\leq t}\lambda_{j}(s\mid\vec{x})\}$, resume a intensidade de um risco isolado. Ela não é a proporção de estudantes que escapa do desfecho, porque ignora quem já saiu pela outra porta. Serve para comparar perfis.
+
+O **tempo mediano** é o semestre em que $S_{j}$ está mais perto de 0,5.
+
+## Resultados
+
+### Quem é aprovado no primeiro ano
+
+A @fig-correspondencia cruza a situação nas disciplinas do primeiro ano com cinco características, por análise de correspondência. Em todos os painéis, o primeiro eixo, que concentra de 88% a 99% da variação, separa a aprovação (à esquerda) das reprovações e da desistência (à direita).
+
+::: {.column-page}
+![Análise de correspondência entre a situação nas disciplinas do primeiro ano (vermelho) e o perfil do estudante (azul). Ap.: aprovação; Rp.: reprovação, por nota ou por frequência; SM: salários mínimos; E.M.: ensino médio; (I): integral; (N): noturno.](correspondencia.png){#fig-correspondencia fig-alt="Cinco biplots, por idade, etnia, setor do ensino médio, renda e curso. A aprovação fica à esquerda em todos; à direita ficam reprovações e desistência, junto dos mais velhos, de menor renda e das licenciaturas noturnas."}
+:::
+
+Do lado da aprovação estão os mais jovens, as maiores rendas e quem não veio da escola pública. Do outro lado estão os ingressantes mais velhos, pretos, pardos e indígenas, quem veio da escola pública e as menores rendas. Entre os cursos, boa parte das engenharias fica à esquerda, enquanto as licenciaturas noturnas e os cursos de Saneamento Ambiental ficam à direita, na direção da desistência e da reprovação por frequência. Estatística e Engenharia de Alimentos (N) se aproximam mais da reprovação por nota.
+
+### Um curso de perto: Ciência da Computação
+
+A @fig-sobrevivencia mostra as curvas de $S_{j}$ para quatro taxas de aprovação. Elas valem para ingressantes de 2016 que só cursaram disciplinas obrigatórias no primeiro ano.
+
+::: {.column-page}
+![Curvas de sobrevivência estimadas para Ciência da Computação (N), por taxa de aprovação no primeiro ano. As barras verticais marcam o tempo mediano; no semestre 15, o último observado, indicam que a mediana não foi atingida.](sobrevivencia_computacao.png){#fig-sobrevivencia fig-alt="Quatro painéis, com aprovação de 25%, 50%, 75% e 100%. A curva de evasão cai depressa no primeiro e quase não cai no último; a de conclusão faz o contrário."}
+:::
+
+Com 25% de aprovação, o risco de evasão domina e o tempo mediano até ela é de 5 semestres. Com 75%, a ordem se inverte: a evasão não chega à mediana e a conclusão chega no 13º semestre. Com 100%, a conclusão se adianta para o 11º.
+
+### Tempo mediano em dezesseis cursos
+
+A @fig-mediano repete o exercício para 16 cursos e para toda a faixa de taxas de aprovação. **Os pontos no teto de cada painel devem ser lidos como "não atingido"**: a curva não chegou a 0,5 dentro do período observado.
+
+::: {.column-page}
+![Tempo mediano, em semestres, até a conclusão (azul) e até a evasão (vermelho), por taxa de aprovação no primeiro ano. Nos seis últimos painéis, o tipo de linha separa os valores da outra variável escolhida para aquele curso. PAAIS é o programa de ação afirmativa da Unicamp, que dava bônus no vestibular.](tempo_mediano_poster_2026.png){#fig-mediano fig-alt="Dezesseis painéis, um por curso. Em todos, o tempo até a evasão aumenta com a taxa de aprovação; em quase todos, o tempo até a conclusão diminui."}
+:::
+
+O desenho se repete. Conforme a aprovação aumenta, a evasão fica mais distante até deixar de atingir a mediana, e a conclusão fica mais próxima. O que muda é onde isso acontece. Em Engenharia Química (I), a mediana da evasão só é atingida com até 10% de aprovação. Em Física: Licenciatura (N), ela é atingida em toda a faixa: mesmo com aprovação total, a estimativa é de 11 semestres. Em Saneamento Ambiental (I), a conclusão não atinge a mediana com taxa nenhuma.
+
+Nos seis cursos com uma variável a mais, para uma mesma taxa de aprovação:
+
+- em Engenharia Mecânica (I), a evasão é mais tardia entre quem veio da escola pública;
+- em Matemática: Licenciatura (N), ela é mais tardia entre quem usou o PAAIS;
+- em Engenharia de Manufatura (I), ela é mais tardia entre os homens, e a conclusão é mais rápida entre as mulheres;
+- em Engenharia de Alimentos (N), Análise e Desenvolvimento de Sistemas (N) e Estatística (I), ela é mais precoce entre quem teve nota mais alta em geografia, nos dois primeiros, ou em matemática, no último.
+
+O último resultado parece estranho. Uma explicação possível é que quem foi bem no vestibular e mal no primeiro ano tenha mais facilidade para prestar outro vestibular e trocar de curso, mas estes dados não permitem testá-la.
+
+### Quantos evadem e quantos concluem
+
+As curvas anteriores comparam perfis. A @fig-incidencia mostra o que de fato aconteceu em cada curso.
+
+::: {.column-page}
+![Incidência acumulada de conclusão (azul) e de evasão (vermelho), por semestre. As escalas mudam de um painel para outro.](incidencia_poster_2026.png){#fig-incidencia fig-alt="Dezesseis painéis, um por curso. A evasão cresce desde os primeiros semestres; a conclusão começa perto do tempo previsto no currículo e, na maioria dos cursos, ultrapassa a evasão."}
+:::
+
+A evasão se acumula desde o início, e a conclusão só aparece perto do tempo previsto no currículo. As diferenças entre cursos são grandes. Em Engenharia Química (N), a incidência chega a 83% de conclusão e 12% de evasão. Em Física: Licenciatura (N), é quase o inverso: 12% de conclusão e 81% de evasão. Em Estatística (I), o meu curso, os dois desfechos terminam próximos, com 47% e 44%.
+
+### O que entrou nos modelos
+
+A taxa de aprovação foi selecionada nos 25 cursos, sempre com o mesmo sinal: quanto maior, maior o risco de concluir e menor o de evadir. A proporção de disciplinas obrigatórias entrou em 17. Fora essas duas, só seis cursos incluíram outra variável, e renda e etnia não entraram em nenhum.
+
+## Discussão
+
+O desempenho no primeiro ano está associado à evasão e ao tempo de permanência em todos os cursos analisados: quanto menor a taxa de aprovação, maior e mais rápida a evasão. Alguns cuidados ajudam a não ler mais do que isso.
+
+**É associação, não efeito.** Parte da relação pode correr no sentido contrário: quem já decidiu sair deixa de frequentar as aulas e reprova. Um quarto das evasões ocorreu até o segundo semestre, quando o desempenho do primeiro ano e a própria saída são quase o mesmo acontecimento. Por isso, a taxa de aprovação serve melhor como sinal de alerta do que como explicação.
+
+**Renda e etnia fora dos modelos não significa que não importem.** A @fig-correspondencia mostra que elas estão associadas ao desempenho. Depois que a taxa de aprovação entra no modelo, elas acrescentam pouco, o que é compatível com uma influência que passa pelo próprio desempenho.
+
+**O ajuste não é igual em todos os cursos.** Os resíduos de Cox-Snell foram adequados na maior parte dos modelos, mas não em todos.
+
+Na prática, a informação necessária para perceber o risco aparece cedo. Ao fim do primeiro ano, a universidade já conhece a única variável que entrou em todos os modelos, a tempo de agir.
+
+## Referências
+
+Colosimo, E. A.; Giolo, S. R. (2006). *Análise de sobrevivência aplicada*. São Paulo: Edgard Blücher.
+
+Kalbfleisch, J. D.; Prentice, R. L. (2002). *The statistical analysis of failure time data*. 2. ed. Hoboken: John Wiley & Sons.
+
+Tutz, G.; Schmid, M. (2016). *Modeling discrete time-to-event data*. Cham: Springer. [doi:10.1007/978-3-319-28158-2](https://doi.org/10.1007/978-3-319-28158-2)

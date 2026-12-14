@@ -1,0 +1,173 @@
+---
+title: "Fé e ciência: estudar e anunciar as obras do Senhor"
+description: "Fazer ciência e anunciar o evangelho de forma criativa e acolhedora. Texto da oficina que conduzi em parceria com a ABC²."
+date: "2024-08-31"
+categories: [teologia, fé e ciência]
+---
+
+Este texto vem da Oficina Fé e Ciência, que conduzi em 31 de agosto de 2024 em parceria com a Associação Brasileira de Cristãos na Ciência (ABC²). O subtítulo da oficina era "fazer ciência e anunciar o evangelho de forma criativa e acolhedora".
+
+## Motivação
+
+> Grandes são as obras do Senhor e dignas de estudo para quem as ama. (Salmo 111.2)
+
+Quem ama as obras do Senhor as estuda. Essas obras têm a ver com a natureza, mas também com a beleza de sua Palavra. A cruz é uma grande obra do Senhor. Se o que acontece na natureza e o significado da cruz não despertam a sua curiosidade, isso é uma evidência de imaturidade na fé.
+
+Porém, há mais um aspecto em estudar as obras do Senhor.
+
+Em 1 Coríntios 14, Paulo diz que o dom de profecia é superior ao de línguas. Quem fala em línguas fala para Deus, ninguém o entende, e edifica a si mesmo. Se a palavra não é compreensível, é como falar ao vento (v. 2, 4 e 9). Não vou me apegar ao que é o dom de línguas. O ponto é que os dons, quando empregados de forma inadequada, não edificam a igreja; e edificar a si mesmo é vaidade.
+
+Já quem profetiza fala para as pessoas: edifica, exorta e consola (v. 3). Edificar a igreja tem a ver com exortar, consolar e ensinar.
+
+Portanto, estudar as obras do Senhor também tem a ver com a **comunicação clara** de seus feitos. Assim o nome dele é glorificado. Ficam, então, duas questões:
+
+1. estudar as obras do Senhor;
+2. anunciar as obras do Senhor.
+
+## Estudar
+
+Estudar as obras do Senhor é estudar sua Palavra e estudar suas obras na natureza. Há uma forma antiga de separar essas duas coisas, em dois andares.^[O esquema dos dois andares é de Francis Schaeffer, em *A morte da razão*.]
+
+::: {.andares}
+::: {.andar}
+**Graça, o nível superior**
+
+Deus, o Criador; o céu e as coisas celestes; a alma humana; a unidade
+:::
+::: {.andar}
+**Natureza, o nível inferior**
+
+A criação; o corpo humano; o visível
+:::
+:::
+
+Quando estudadas sozinhas, elas nos conduzem a alguns problemas. A separação passa a ser esta:
+
+::: {.andares}
+::: {.andar}
+**Fé**
+
+Deus, Jesus, ressurreição; o não racional
+:::
+::: {.andar}
+**Ciência**
+
+Determinismo, física; o racional
+:::
+:::
+
+O resultado é um Jesus imaginário, uma ressurreição relativizada e uma ciência sem esperança.
+
+Então parece que a solução é fazer as duas coisas juntas. Há dois caminhos que logo vêm à mente: colocar o texto bíblico à prova pelo método científico, ou submeter a ciência à fé, de modo que toda a ciência deva confirmar todo o texto bíblico.
+
+Na primeira tentativa já aparece o conflito. De um lado, Gênesis 1 e 2: Deus criou o mundo em 7 dias. Do outro, fósseis de 230 milhões de anos.
+
+### Afinal, de que ciência estamos falando?
+
+Para Karl Popper, algo é científico se é **falseável**, e é falseável se posso propor um experimento para refutar a hipótese. Isso tem uma implicação: não sabemos se algo é verdadeiro, somente que não temos evidência para dizer que é falso.
+
+O passo a passo fica assim:
+
+1. observar algum evento;
+2. ter alguma hipótese sobre ele e estabelecer pressupostos;
+3. ~~verificar se a hipótese é válida~~ testar a hipótese da forma que estiver ao meu alcance.
+
+### Exemplo 1: o chuveiro
+
+- **Evento:** o chuveiro não esquenta.
+- **Hipótese:** o chuveiro queimou.
+- **Pressuposto:** não caiu a energia da rua.
+- **Experimentos:** observar o disjuntor da casa; observar a resistência.
+
+Ou seja, no mais ordinário do dia a dia estamos fazendo ciência.
+
+### Exemplo 2: o cigarro
+
+- **Evento:** pessoas que fumam têm mais incidência de câncer de pulmão.
+- **Hipótese:** fumar aumenta o risco de câncer.
+- **Pressuposto:** os dados que temos são de boa qualidade.
+- **Experimento:** ?
+
+O experimento que deveria ser proposto é altamente antiético. Porém, pela quantidade de evidências já levantadas ao redor dele, é muito improvável encontrar alguma que refute a hipótese. Aqui, a questão da falseabilidade é um pouco flexibilizada.
+
+### Exemplo 3: a desigualdade
+
+- **Evento:** pobreza e desigualdade.
+- **Hipótese:** políticas públicas com benefícios à classe mais pobre diminuem a desigualdade e a pobreza.
+- **Pressuposto:** depende.
+- **Experimento:** ?
+
+Como no caso do câncer, não é tão simples estabelecer um experimento objetivo. Mas as ciências humanas também têm caráter científico. E a teologia?
+
+### Exemplo 4: a oração
+
+- **Evento:** em Mateus 7.7-8, Jesus diz que quem pede recebe, quem busca encontra e a quem bate a porta será aberta.
+- **Hipótese:** se eu orar pedindo, o Senhor vai conceder.
+- **Pressuposto:** a tradução é boa, o texto não foi alterado ao longo do tempo etc.
+- **Experimento:** ?
+
+Em João 14.13-14, Jesus promete fazer o que pedirmos *em seu nome*, a fim de que o Pai seja glorificado no Filho. Isso dá evidência de que a minha hipótese é uma meia verdade.
+
+### Exemplo 5: a criação
+
+- **Evento:** Gênesis 1 e 2: Deus criou o mundo em 7 dias.
+- **Hipótese:** as catalogações de fósseis estão erradas.
+- **Pressuposto:** a tradução é boa, o texto não foi alterado ao longo do tempo, Gênesis é um relato etc.
+- **Experimento:** ?
+
+Gênesis é mais parecido com uma poesia do que com um relato, e o texto da criação é semelhante à construção de um templo. No sétimo dia, tendo terminado a obra, Deus descansou, e por isso abençoou e santificou esse dia (Gênesis 2.2-3). Me parece que Deus não teve a intenção de escrever os primeiros capítulos de Gênesis como um artigo científico.
+
+### Fechando
+
+Agora temos dicas de como estudar as obras do Senhor. A partir dos exemplos, diria que estudá-las com criatividade tem a ver com **honestidade teológica e científica, e curiosidade**.
+
+Então, agora que temos o conteúdo, é só falar sobre ele, certo?
+
+## Anunciar
+
+Lembrando do dom de línguas: se não houver quem interprete, é somente para edificação própria. Ninguém entende nossos jargões crentes, e as pessoas não têm a mesma experiência que nós com Deus.
+
+E quem é o próximo? É seu colega de turma, de trabalho, de pesquisa ou de laboratório. São seus familiares. É o seu próximo, seja ele cristão ou não, porque pregar o evangelho para cristãos também é importante.
+
+Para anunciar a ele, duas coisas ajudam: entender as filosofias do meio e as experiências pessoais.
+
+### Filosofias do meio
+
+Com todo o desenvolvimento tecnológico e científico e a autonomia da ciência, os dois andares mudaram:
+
+::: {.andares}
+::: {.andar}
+**O que era a Graça**
+
+~~Deus~~, ~~liberdade~~, ~~amor~~
+:::
+::: {.andar}
+**Natureza**
+
+Física, determinismo
+:::
+:::
+
+O texto bíblico já adiantava o que aconteceria. Eclesiastes 3.11 diz que Deus pôs a eternidade no coração do homem, sem que este consiga compreender a obra de Deus do começo ao fim. A racionalidade sozinha leva ao desespero.
+
+Existe uma barreira entre o andar superior e o inferior. Porém, para essa filosofia, a forma de conhecer o andar superior não é pelas Escrituras. E, como não há uma autoridade nele, eu escolho a minha.
+
+Às vezes, o que é *prazeroso* é o que me leva ao andar superior e me justifica: o trabalho, ou ter o máximo de experiências. Outras vezes, é o que *não é racional*: a poesia, a arte contemporânea. Não sou contra essas coisas, mas contra colocá-las como um fim último.
+
+A filosofia do meio é individualista. Falar do evangelho é ofensivo, e abrir mão do que é meu não faz sentido: "isso é a sua verdade, não é a minha". Nós também estamos sujeitos a isso. "Por que deveria frequentar a igreja? Posso ler a Palavra sozinho."
+
+### Experiências pessoais
+
+As pessoas são de uma forma dependendo também do lugar e do tempo. O que conhecemos do outro está profundamente ligado às nossas experiências pessoais e às nossas experiências com ele. Um trauma do próximo muda a forma como nos relacionamos com ele, e um trauma em nós também.
+
+São inúmeros os fatores que cada um carrega em sua própria experiência: a família, os amigos, a formação, a experiência com a igreja.
+
+Por isso, anunciar a Palavra com clareza, além de conhecer a matéria, tem a ver com **ser curioso pelo outro**, e curioso sobre como podemos servi-lo.
+
+## Por fim
+
+Independentemente do momento do seu relacionamento com Deus, o Senhor faz a cada dia um novo convite, e ele é fiel à sua promessa. Em Apocalipse 3.20, Jesus está à porta e bate; se alguém ouvir a sua voz e abrir, ele entrará e os dois cearão juntos. E Provérbios 2.4-5 promete que quem buscar a sabedoria como quem busca um tesouro escondido achará o conhecimento de Deus.
+
+## Referência
+
+Schaeffer, F. *A morte da razão*. Original: *Escape from Reason*.

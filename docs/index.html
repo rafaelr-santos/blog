@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.9.37">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>scripts</title>
+<title>Rafael Ribeiro, estatístico – Rafael Ribeiro</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -33,6 +33,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./favicon.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-listing/list.min.js"></script>
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
@@ -41,10 +42,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-acf12a64177840b8d86f2d4f01b2e9fb.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c7ab57aa33037bad7520c6cb9ec7d6ec.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-f5eee9b2c108df0b12a2a28199455993.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -59,36 +60,36 @@ ul.task-list li input[type="checkbox"] {
   ],
   "show-item-context": false,
   "language": {
-    "search-no-results-text": "No results",
-    "search-matching-documents-text": "matching documents",
-    "search-copy-link-title": "Copy link to search",
-    "search-hide-matches-text": "Hide additional matches",
-    "search-more-match-text": "more match in this document",
-    "search-more-matches-text": "more matches in this document",
-    "search-clear-button-title": "Clear",
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
     "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancel",
-    "search-submit-button-title": "Submit",
-    "search-label": "Search"
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
   }
 }</script>
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-recentes .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-description','listing-categories','listing-reading-time',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-date','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-categories"],
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-recentes'] = new List('listing-recentes', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -132,45 +133,37 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Rafael Ribeiro, estatístico">
+<meta property="og:site_name" content="Rafael Ribeiro">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed fullcontent quarto-light">
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+  <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">scripts</span>
+    <span class="navbar-title">Rafael Ribeiro</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link active" href="./index.html" aria-current="page"> 
-<span class="menu-text">scripts</span></a>
-  </li>  
-</ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./about.html"> 
-<span class="menu-text">About</span></a>
+    <a class="nav-link" href="./index.html#pesquisa"> 
+<span class="menu-text">Pesquisa</span></a>
   </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/"> <i class="bi bi-github" role="img">
-</i> 
-<span class="menu-text"></span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html#trajetoria"> 
+<span class="menu-text">Trajetória</span></a>
   </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com"> <i class="bi bi-twitter" role="img">
-</i> 
-<span class="menu-text"></span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="./artigos/index.html"> 
+<span class="menu-text">Artigos</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -180,45 +173,213 @@ window.Quarto = {
     </nav>
 </header>
 <!-- content -->
-<header id="title-block-header" class="quarto-title-block default page-columns page-full">
-  <div class="quarto-title-banner page-columns page-full">
-    <div class="quarto-title column-page-left">
-      <h1 class="title">scripts</h1>
-            <p class="subtitle lead">Statistics, R, theology, and other things</p>
-                      </div>
-  </div>
-    
-  
-  <div class="quarto-title-meta column-page-left">
-
-      
-    
-      
-    </div>
-    
-  
-  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<div id="quarto-content" class="quarto-container page-layout-custom page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(0)</span></div></div></div>
 <!-- main -->
-<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content">
 
 
 
 
-
-
-
-
-
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
-<div class="list quarto-listing-default">
-
+<div class="abertura">
+<div class="faixa">
+<h1 class="titulos">
+<s class="sonho">Ph.D. Rafael Ribeiro <small>(???)</small></s>
+<span class="em-curso">M.Sc. Rafael Ribeiro <small>(em andamento)</small></span>
+<span>B.Sc. Rafael Ribeiro</span>
+</h1>
 </div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</div>
+<figure class="permanencia figure">
+<div class="painel">
+<svg viewbox="0 0 100 100" preserveaspectratio="none" aria-hidden="true">
+<rect class="no-curso" width="100" height="100"></rect>
+<path class="evadiu" d="M0,0V7.5H7.14V15.36H14.29V20.86H21.43V25.22H28.57V28.58H35.71V31.44H42.86V33.84H50V35.82H57.14V37.37H64.29V38.62H71.43V39.59H78.57V40.35H85.71V40.86H92.86V41.21H100V0Z"></path>
+<path class="concluiu" d="M0,100V100H7.14V100H14.29V100H21.43V100H28.57V100H35.71V100H42.86V100H50V80.15H57.14V68.63H64.29V58H71.43V52.19H78.57V47.65H85.71V45.17H92.86V43.53H100V100Z"></path>
+</svg>
+<span class="rotulo r-evadiu">aspirante a acadêmico</span>
+<span class="rotulo r-no-curso">estatístico mais ou menos</span>
+<span class="rotulo r-concluiu">cristão meia boca</span>
+</div>
+</figure>
+<div class="faixa apresentacao">
+<p>Sou estatístico na Comvest, a comissão responsável pelo vestibular da Unicamp, e faço mestrado em Estatística no IMECC. Trabalho com dados de educação e gosto de perguntas sobre tempo: quanto dura, quando termina e por quê.</p>
+</div>
+<section id="pesquisa" class="level2 faixa secao">
+<h2 data-anchor-id="pesquisa">Pesquisa</h2>
+<section id="evasão-e-tempo-de-permanência-na-unicamp" class="level3 projeto">
+<h3 data-anchor-id="evasão-e-tempo-de-permanência-na-unicamp">Evasão e tempo de permanência na Unicamp</h3>
+<p>Iniciação científica com bolsa FAPESP, orientada pelo Prof.&nbsp;Rafael Pimentel Maia. Usamos regressão logística e um modelo de riscos competitivos em tempo discreto para entender como o desempenho no primeiro ano, as notas do vestibular e o perfil socioeconômico se relacionam com a evasão nos cursos de exatas. O trabalho ficou entre os 20 premiados com o Mérito Científico no XXX Congresso de Iniciação Científica da Unicamp.</p>
+<p><span class="quando">2021 a 2022</span> <a href="https://bv.fapesp.br/pt/bolsas/197956/estudo-do-desempenho-em-disciplinas-de-primeiro-ano-e-o-impacto-na-evasao-e-no-tempo-de-permanencia-/">Projeto na FAPESP</a></p>
+</section>
+</section>
+<section id="trajetoria" class="level2 faixa secao">
+<h2 data-anchor-id="trajetoria">Trajetória</h2>
+<div class="trajetoria">
+<dl>
+<dt>Em andamento</dt>
+<dd>
+<strong>Mestrado em Estatística</strong>
+</dd>
+<dd>
+IMECC, Unicamp
+</dd>
+<dt>Desde 2023</dt>
+<dd>
+<strong>Estatístico na Comvest</strong>
+</dd>
+<dd>
+Coordenação de Pesquisa da Comissão Permanente para os Vestibulares da Unicamp
+</dd>
+<dt>2019 a 2022</dt>
+<dd>
+<strong>Bacharelado em Estatística</strong>
+</dd>
+<dd>
+Unicamp. Em 2022, fui representante discente do curso na Comissão de Graduação.
+</dd>
+<dt>2016 a 2018</dt>
+<dd>
+<strong>Ensino médio integrado ao técnico em Informática</strong>
+</dd>
+<dd>
+ETEC Bento Quirino, Campinas
+</dd>
+</dl>
+</div>
+<section id="apresentações" class="level3">
+<h3 data-anchor-id="apresentações">Apresentações</h3>
+<div class="trajetoria">
+<dl>
+<dt>2025</dt>
+<dd>
+<strong>Modelagem espaço-temporal bayesiana do risco de roubo de celulares nos municípios de São Paulo utilizando INLA: estimação e predição</strong>
+</dd>
+<dd>
+Pôster, I Congresso do IMECC, Campinas
+</dd>
+<dt>2024</dt>
+<dd>
+<strong>Dia a dia e mercado de trabalho do estatístico</strong>
+</dd>
+<dd>
+Palestra convidada, Semana da Estatística da Unicamp, Campinas
+</dd>
+<dt>2022</dt>
+<dd>
+<strong>Estudo do desempenho em disciplinas de primeiro ano e o impacto na evasão e no tempo de permanência de estudantes dos cursos de exatas da Unicamp</strong>
+</dd>
+<dd>
+Pôster, XXX Congresso de Iniciação Científica da Unicamp, Campinas
+</dd>
+<dt>2022</dt>
+<dd>
+<strong>Estudo do desempenho em disciplinas de primeiro ano e o impacto na evasão e no tempo de permanência de estudantes dos cursos de exatas da Unicamp</strong>
+</dd>
+<dd>
+Pôster, 24º Simpósio Nacional de Probabilidade e Estatística (SINAPE), Gramado
+</dd>
+<dt>2018</dt>
+<dd>
+<strong>Helpet</strong>
+</dd>
+<dd>
+Pôster, VI Mostra de Ciências e Tecnologia Instituto 3M, Sumaré
+</dd>
+<dt>2018</dt>
+<dd>
+<strong>MarketGarden</strong>
+</dd>
+<dd>
+Pôster, BENTOTEC, Campinas
+</dd>
+<dt>2017</dt>
+<dd>
+<strong>SmartOrganizer</strong>
+</dd>
+<dd>
+Pôster, BENTOTEC, Campinas
+</dd>
+<dt>2016</dt>
+<dd>
+<strong>Estacionamento Inteligente</strong>
+</dd>
+<dd>
+Pôster, BENTOTEC, Campinas
+</dd>
+</dl>
+</div>
+</section>
+</section>
+<section id="artigos" class="level2 faixa secao">
+<h2 data-anchor-id="artigos">Artigos recentes</h2>
+<div id="listing-recentes" class="quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-categories="dGVvbG9naWElMkNmJUMzJUE5JTIwZSUyMGNpJUMzJUFBbmNpYQ==" data-listing-date-sort="1725073200000" data-listing-file-modified-sort="1797273653362" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1363">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./artigos/fe-e-ciencia/index.html" class="no-external">Fé e ciência: estudar e anunciar as obras do Senhor</a>
+</h3>
+<div class="delink listing-description"><a href="./artigos/fe-e-ciencia/index.html" class="no-external">
+<p>Fazer ciência e anunciar o evangelho de forma criativa e acolhedora. Texto da oficina que conduzi em parceria com a ABC².</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./artigos/fe-e-ciencia/index.html" class="no-external">
+<div class="listing-date">
+31 de ago. de 2024
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="dGVvbG9naWElMkNsZWl0dXJhcw==" data-listing-date-sort="1685156400000" data-listing-file-modified-sort="1797273653362" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1221">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./artigos/desejando-o-reino/index.html" class="no-external">Você é aquilo que ama: práticas, liturgias e a formação do desejo</a>
+</h3>
+<div class="delink listing-description"><a href="./artigos/desejando-o-reino/index.html" class="no-external">
+<p>Um estudo dos capítulos 2 e 3 de Desejando o Reino, de James K. A. Smith, sobre práticas tênues e densas e as liturgias seculares.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./artigos/desejando-o-reino/index.html" class="no-external">
+<div class="listing-date">
+27 de mai. de 2023
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-categories="ZXN0YXQlQzMlQURzdGljYSUyMGVzcGFjaWFsJTJDZWxlaSVDMyVBNyVDMyVCNWVz" data-listing-date-sort="1670295600000" data-listing-file-modified-sort="1797272545969" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1681">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./artigos/eleicoes-minas-gerais/index.html" class="no-external">O que acompanha a variação do voto em Minas Gerais entre 2018 e 2022</a>
+</h3>
+<div class="delink listing-description"><a href="./artigos/eleicoes-minas-gerais/index.html" class="no-external">
+<p>Modelos espaciais para a mudança na votação de Bolsonaro entre dois segundos turnos, nos 853 municípios do estado.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./artigos/eleicoes-minas-gerais/index.html" class="no-external">
+<div class="listing-date">
+6 de dez. de 2022
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">Sem itens correspondentes</div>
+</div>
+<p><a href="./artigos/index.html" class="botao">Todos os artigos</a></p>
+</section>
+<script>
+// As categorias de um artigo aberto a partir daqui apontam para esta página; a lista filtrável fica em Artigos.
+if (location.hash.startsWith("#category=")) location.replace("artigos/index.html" + location.hash);
+</script>
+
+
+
+
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -244,12 +405,12 @@ window.Quarto = {
       // flash "checked"
       button.classList.add('code-copy-button-checked');
       var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
+      button.setAttribute("title", "Copiada");
       let tooltip;
       if (window.bootstrap) {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
+        button.setAttribute("data-bs-title", "Copiada");
         tooltip = new bootstrap.Tooltip(button, 
           { trigger: "manual", 
             customClass: "code-copy-button-tooltip",
@@ -292,7 +453,7 @@ window.Quarto = {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/rafaelr-santos\.github\.io\/blog");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -620,6 +781,40 @@ window.Quarto = {
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Rafael Ribeiro, Campinas, SP</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="http://lattes.cnpq.br/6649735339483914">
+<p>Lattes</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://orcid.org/0000-0003-0329-4342">
+<p>ORCID</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://www.linkedin.com/in/rafael-ribeiro-b809aa162/">
+<p>LinkedIn</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/rafaelr-santos">
+<p>GitHub</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
 
 
 

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Georgia, serif" font-size="24" text-anchor="middle">
+<rect width="720" height="400" fill="#FFF8EE"/>
+<g stroke="#191919" stroke-width="2.5">
+<ellipse cx="360" cy="200" rx="340" ry="185" fill="#FFC53D"/>
+<ellipse cx="360" cy="222" rx="225" ry="145" fill="#FF5A5A"/>
+<ellipse cx="360" cy="248" rx="125" ry="95" fill="#2D5BFF"/>
+</g>
+<text x="360" y="58" fill="#191919">rituais</text>
+<text x="360" y="125" fill="#191919">práticas</text>
+<text x="360" y="256" fill="#fff">liturgias</text>
+</svg>

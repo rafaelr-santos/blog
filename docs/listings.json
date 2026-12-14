@@ -1,6 +1,20 @@
 [
   {
+    "listing": "/artigos/index.html",
+    "items": [
+      "/artigos/fe-e-ciencia/index.html",
+      "/artigos/desejando-o-reino/index.html",
+      "/artigos/eleicoes-minas-gerais/index.html",
+      "/artigos/evasao-tempo-permanencia/index.html"
+    ]
+  },
+  {
     "listing": "/index.html",
-    "items": []
+    "items": [
+      "/artigos/fe-e-ciencia/index.html",
+      "/artigos/desejando-o-reino/index.html",
+      "/artigos/eleicoes-minas-gerais/index.html",
+      "/artigos/evasao-tempo-permanencia/index.html"
+    ]
   }
 ]

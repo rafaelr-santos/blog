@@ -1,0 +1,176 @@
+---
+title: "O que acompanha a variação do voto em Minas Gerais entre 2018 e 2022"
+description: "Modelos espaciais para a mudança na votação de Bolsonaro entre dois segundos turnos, nos 853 municípios do estado."
+date: "2022-12-06"
+categories: [estatística espacial, eleições]
+image: variacao.png
+lightbox: true
+---
+
+Entre o segundo turno de 2018 e o de 2022, a votação de Jair Bolsonaro mudou de forma desigual em Minas Gerais: cresceu em alguns municípios e encolheu em outros. Este artigo pergunta quais características socioeconômicas dos municípios acompanham essa mudança.
+
+O texto vem do meu trabalho final de Geoestatística (ME907, IMECC/Unicamp), apresentado em dezembro de 2022. Em 2026, revisei o projeto e corrigi um erro na junção das bases de dados, que atribuía a parte dos municípios os dados de outros. Os resultados abaixo são os da versão corrigida.
+
+## Dados
+
+A unidade de análise é o município, e todos os 853 de Minas Gerais entram. Os votos vêm do Tribunal Superior Eleitoral. As características dos municípios são estas:
+
+- **IDHM** (2010), o índice de desenvolvimento humano municipal;
+- **saneamento básico** (2010), a porcentagem da população com esgotamento sanitário adequado;
+- **escolarização** (2010), a porcentagem de crianças de 6 a 14 anos na escola;
+- **mortalidade infantil** (2020), em óbitos por mil nascidos vivos;
+- **salário médio mensal** dos trabalhadores formais, em salários mínimos;
+- **auxílio emergencial**, o valor acumulado por habitante;
+- **crimes violentos** registrados entre janeiro de 2018 e setembro de 2022, por mil habitantes.
+
+As cinco primeiras são do IBGE, a sexta é do Portal da Transparência e a última, da Secretaria de Justiça e Segurança Pública de Minas Gerais. A população estimada de 2021 serve para calcular as taxas por habitante.
+
+### A variável resposta
+
+Para cada município, a resposta é o saldo de votos de Bolsonaro em proporção do total de votos de 2018, incluindo brancos e nulos:
+
+$$
+y=\frac{\text{Total}_{2018}+(\text{Bolsonaro}_{2022}-\text{Bolsonaro}_{2018})}{\text{Total}_{2018}}
+$$
+
+Se $y=1$, ele teve o mesmo número de votos nas duas eleições. Se $y=1{,}05$, ganhou votos equivalentes a 5% do total de 2018.
+
+## O que aconteceu nas urnas
+
+| Segundo turno | Bolsonaro | Adversário | Municípios vencidos por Bolsonaro |
+|:--|--:|--:|--:|
+| 2018 (Haddad) | 6.100.107 | 4.382.952 | 445 |
+| 2022 (Lula) | 6.141.310 | 6.190.960 | 289 |
+
+: Votos para presidente no segundo turno em Minas Gerais. {#tbl-votos}
+
+::: {.column-page}
+![Candidato mais votado no segundo turno em cada município.](mais-votado.png){#fig-vencedor fig-alt="Dois mapas de Minas Gerais. Em 2018, Bolsonaro vence na maior parte do sul, do centro e do oeste; em 2022, Lula avança sobre parte dessas regiões, e o norte e o nordeste ficam com o adversário de Bolsonaro nas duas eleições."}
+:::
+
+Há um aparente paradoxo aqui. Bolsonaro venceu em 156 municípios a menos, mas **ganhou votos em 593**, perdeu em 258 e repetiu a votação em 2. A explicação é que o total de votos também cresceu, cerca de 7% no estado, e a maior parte desse crescimento foi para o adversário. Em *proporção dos votos válidos*, Bolsonaro passou de 58,2% para 49,8% no estado e recuou em 769 municípios.
+
+Por isso, "ganhar votos" neste artigo quer dizer ter mais votos em número absoluto, e não ter uma fatia maior do eleitorado.
+
+::: {.column-page}
+![Variável resposta. Azul: Bolsonaro teve mais votos em 2022 do que em 2018; vermelho: teve menos.](variacao.png){#fig-variacao fig-alt="Mapa de Minas Gerais. Os ganhos se concentram no norte e no noroeste e em um trecho do leste; as perdas, no sul e em partes do centro."}
+:::
+
+A @fig-variacao já mostra o padrão mais importante dos dados: as cores vêm em manchas. Os ganhos se concentram no norte e no noroeste, e as perdas aparecem mais no sul e em partes do centro. Nos 119 municípios mais ao norte (acima de 17° S), ele ganhou votos em 98%, embora partisse de uma votação baixa: em média, menos de um terço dos votos válidos em 2018. Nos 230 mais ao sul (abaixo de 21° S), ganhou em 44%.
+
+## As características dos municípios
+
+::: {.column-page}
+![Características dos municípios.](covariaveis.png){#fig-covariaveis fig-alt="Oito mapas. Saneamento e IDHM são maiores no sul e no oeste e menores no norte e no nordeste; o auxílio emergencial por habitante é maior no leste e no nordeste."}
+:::
+
+As covariáveis também têm geografia, e algumas andam juntas. A correlação entre IDHM e saneamento é 0,64; entre IDHM e auxílio emergencial, −0,52. O escalonamento multidimensional da @fig-mds resume isso: a primeira coordenada separa municípios com IDHM, saneamento e salário maiores daqueles com mais auxílio emergencial por pessoa.
+
+::: {.column-page}
+![Escalonamento multidimensional clássico dos municípios, com a distância euclidiana entre as sete covariáveis padronizadas. As setas mostram a correlação de cada covariável com as coordenadas.](mds.png){#fig-mds fig-alt="Nuvem de pontos dos municípios. Para a direita apontam IDHM, saneamento e salário; para a esquerda, auxílio emergencial."}
+:::
+
+## Dependência espacial
+
+Para medir o quanto vizinhos se parecem, é preciso dizer quem é vizinho de quem. Considerei vizinhos os municípios que compartilham fronteira, o que dá uma matriz $\mathbf{W}$ com $w_{ij}=1$ para vizinhos e 0 nos demais casos.
+
+::: {.column-page}
+![Estrutura de vizinhança: cada segmento liga dois municípios que compartilham fronteira.](vizinhanca.png){#fig-vizinhanca fig-alt="Mapa dos municípios com segmentos ligando os centros dos vizinhos."}
+:::
+
+O I de Moran mede a correlação entre cada município e seus vizinhos. Para a variável resposta, ele vale **0,418**, quando o esperado sem dependência seria −0,001 ($z=20{,}7$; $p<0{,}001$). Municípios vizinhos tiveram variações parecidas. Uma regressão comum, que trata as observações como independentes, não é adequada.
+
+## Modelos
+
+Comparei a regressão linear com três formas de incluir o espaço. Nos dois primeiros modelos, a dependência está na covariância dos erros:
+
+**CAR** (autorregressivo condicional):
+
+$$
+\mathbf{y}\sim N\left(\mathbf{X}\boldsymbol\beta,\;\sigma^{2}(\mathbf{I}-\lambda\mathbf{W})^{-1}\right)
+$$
+
+**SAR** (autorregressivo simultâneo):
+
+$$
+\mathbf{y}\sim N\left(\mathbf{X}\boldsymbol\beta,\;\sigma^{2}\left[(\mathbf{I}-\lambda\mathbf{W})^\top(\mathbf{I}-\lambda\mathbf{W})\right]^{-1}\right)
+$$
+
+No terceiro, o **CAR Gama**, a resposta tem distribuição Gama com ligação logarítmica, e o espaço entra como um efeito aleatório de cada município.
+
+A resposta é um pouco assimétrica, então ajustei o CAR e o SAR também com a transformação de Box-Cox (estimativa de −2,01; usei −2). As covariáveis foram padronizadas, para que os efeitos sejam comparáveis entre si.
+
+| Modelo | Parâmetro espacial | AIC | ΔAIC |
+|:--|--:|--:|--:|
+| CAR Box-Cox | 0,143 | −3.347,7 | 0,0 |
+| CAR Gama | 0,144 | −3.338,8 | 8,9 |
+| SAR Box-Cox | 0,098 | −3.335,6 | 12,0 |
+| CAR | 0,143 | −3.326,8 | 20,8 |
+| SAR | 0,099 | −3.314,5 | 33,2 |
+| Linear | – | −3.114,9 | 232,7 |
+
+: Comparação dos modelos. O AIC está sempre na escala da resposta original. {#tbl-modelos}
+
+Qualquer modelo espacial é muito melhor que o linear. No CAR, o parâmetro espacial está perto do maior valor possível, 0,146, sinal de uma dependência muito forte.
+
+### Diagnóstico
+
+Descontada a correlação que cada modelo prevê, os resíduos dos modelos espaciais não têm mais dependência: o I de Moran fica entre −0,03 e 0,00, com valores-p acima de 0,16. No modelo linear, ele continua em 0,36.
+
+A normalidade, por outro lado, é rejeitada em todos. A @fig-residuos mostra que o desvio está nas caudas, mais pesadas que as da normal. Com 853 municípios, o impacto sobre os testes dos coeficientes tende a ser pequeno.
+
+::: {.column-page}
+![Resíduos dos modelos CAR, já sem a correlação espacial prevista: contra os valores ajustados (acima) e contra os quantis da normal (abaixo).](residuos.png){#fig-residuos fig-alt="Seis gráficos de resíduos. Não há tendência clara com os valores ajustados; nos gráficos de quantis, os pontos se afastam da reta nas pontas."}
+:::
+
+## Resultados
+
+Uso o CAR sem transformação para interpretar, porque seus coeficientes estão na escala original. As conclusões são as mesmas nos cinco modelos espaciais, como mostra a @fig-efeitos.
+
+::: {.column-page}
+![Associação de cada covariável com a resposta, por modelo, com intervalos de confiança de 95%. Nos modelos com Box-Cox, o valor é aproximado.](efeitos.png){#fig-efeitos fig-alt="Intervalos por covariável e modelo. Saneamento e IDHM ficam abaixo de zero; auxílio emergencial e salário, acima; mortalidade infantil, crimes e escolarização cruzam o zero."}
+:::
+
+| Covariável | 1 desvio padrão | Efeito (p.p.) | IC 95% | Valor-p |
+|:--|--:|--:|:-:|--:|
+| Município médio | – | 2,30 | [1,79; 2,82] | <0,001 |
+| Saneamento básico | 25,70 | −0,84 | [−1,19; −0,50] | <0,001 |
+| IDHM | 0,05 | −0,46 | [−0,86; −0,06] | 0,026 |
+| Escolarização de 6 a 14 anos | 1,69 | −0,13 | [−0,37; 0,11] | 0,302 |
+| Crimes por mil habitantes | 4,22 | −0,07 | [−0,39; 0,26] | 0,684 |
+| Mortalidade infantil | 14,00 | 0,08 | [−0,14; 0,30] | 0,462 |
+| Salário médio mensal | 0,37 | 0,33 | [0,06; 0,59] | 0,015 |
+| Auxílio emergencial por pessoa | 278,57 | 0,36 | [0,07; 0,65] | 0,016 |
+
+: Modelo CAR. O efeito é a diferença esperada na resposta, em pontos percentuais (p.p.) do total de votos de 2018, para um desvio padrão a mais na covariável. A primeira linha é a variação esperada com todas as covariáveis na média. {#tbl-efeitos}
+
+No município médio, Bolsonaro teve um ganho de 2,3 p.p. Um efeito negativo, portanto, significa **ganhar menos**, e não necessariamente perder.
+
+- **Associados a um ganho menor:** saneamento básico, a associação mais forte, com −0,84 p.p. a cada 26 p.p. de cobertura; e IDHM, com −0,46 p.p.
+- **Associados a um ganho maior:** auxílio emergencial por pessoa, com +0,36 p.p., e salário médio, com +0,33 p.p.
+- **Sem evidência de associação:** crimes, escolarização e mortalidade infantil.
+
+Ignorar o espaço mudaria a conclusão. No modelo linear, a escolarização pareceria significativa; nos espaciais, deixa de ser.
+
+## Limitações
+
+**Os efeitos são pequenos.** No modelo linear, as sete covariáveis juntas explicam 14% da variação entre os municípios.
+
+**Só o saneamento tem evidência forte.** IDHM, salário e auxílio têm valores-p entre 0,01 e 0,05 e não resistiriam a uma correção para sete testes.
+
+**A resposta conta votos, não preferência.** Ela cresce também onde mais gente foi votar. Uma associação com a resposta pode refletir o comparecimento ou o tamanho do eleitorado, e não só a escolha entre os candidatos.
+
+**São associações entre municípios.** Elas não mostram causa nem dizem como cada eleitor votou. Que o ganho tenha sido maior onde houve mais auxílio por pessoa, por exemplo, não significa que quem recebeu o auxílio mudou o voto.
+
+**Falta algo regional.** A dependência espacial muito forte sugere fatores que o modelo não inclui. Além disso, as covariáveis são de anos diferentes, de 2010 a 2022.
+
+## Conclusão
+
+A variação do voto em Minas teve, antes de tudo, uma cara regional: a média dos municípios vizinhos acompanha 38% da variação, contra os 14% explicados pelas características socioeconômicas que analisei. Entre elas, o saneamento básico é a que mais se destaca, com ganhos menores de Bolsonaro onde a cobertura é maior. Por que isso acontece, estes dados não respondem.
+
+## Fontes dos dados
+
+- Tribunal Superior Eleitoral: [votação por seção, 2018 e 2022](https://dadosabertos.tse.jus.br/dataset/)
+- IBGE: [Cidades, panorama de Minas Gerais](https://cidades.ibge.gov.br/brasil/mg/panorama) e malha municipal de 2021
+- Portal da Transparência: [benefícios ao cidadão](https://portaldatransparencia.gov.br/beneficios)
+- Secretaria de Justiça e Segurança Pública de Minas Gerais: [dados abertos](http://www.seguranca.mg.gov.br/2018-08-22-13-39-06/dados-abertos)

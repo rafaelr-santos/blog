@@ -1,0 +1,14 @@
+```{=html}
+<figure class="permanencia">
+<div class="painel">
+<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+<rect class="no-curso" width="100" height="100"/>
+<path class="evadiu" d="M0,0V7.5H7.14V15.36H14.29V20.86H21.43V25.22H28.57V28.58H35.71V31.44H42.86V33.84H50V35.82H57.14V37.37H64.29V38.62H71.43V39.59H78.57V40.35H85.71V40.86H92.86V41.21H100V0Z"/>
+<path class="concluiu" d="M0,100V100H7.14V100H14.29V100H21.43V100H28.57V100H35.71V100H42.86V100H50V80.15H57.14V68.63H64.29V58H71.43V52.19H78.57V47.65H85.71V45.17H92.86V43.53H100V100Z"/>
+</svg>
+<span class="rotulo r-evadiu">aspirante a acadêmico</span>
+<span class="rotulo r-no-curso">estatístico mais ou menos</span>
+<span class="rotulo r-concluiu">cristão meia boca</span>
+</div>
+</figure>
+```

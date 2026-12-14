@@ -1,14 +1,130 @@
 ---
-title: "scripts"
-subtitle: "Statistics, R, theology, and other things"
+pagetitle: "Rafael Ribeiro, estatístico"
+page-layout: custom
 listing:
-  contents: posts
+  id: recentes
+  contents: "artigos/*/index.qmd"
   sort: "date desc"
   type: default
-  categories: true
+  max-items: 3
+  categories: false
   sort-ui: false
   filter-ui: false
-  fields: [date, title, description, categories, reading-time]
-page-layout: full
-title-block-banner: true
+  fields: [date, title, description]
 ---
+
+::: {.abertura}
+::: {.faixa}
+
+```{=html}
+<h1 class="titulos">
+<s class="sonho">Ph.D. Rafael Ribeiro <small>(???)</small></s>
+<span class="em-curso">M.Sc. Rafael Ribeiro <small>(em andamento)</small></span>
+<span>B.Sc. Rafael Ribeiro</span>
+</h1>
+```
+
+:::
+:::
+
+{{< include partes/_permanencia.qmd >}}
+
+::: {.faixa .apresentacao}
+Sou estatístico na Comvest, a comissão responsável pelo vestibular da Unicamp, e faço mestrado em Estatística no IMECC. Trabalho com dados de educação e gosto de perguntas sobre tempo: quanto dura, quando termina e por quê.
+:::
+
+:::: {.faixa .secao}
+
+## Pesquisa {#pesquisa}
+
+::: {.projeto}
+### Evasão e tempo de permanência na Unicamp
+
+Iniciação científica com bolsa FAPESP, orientada pelo Prof. Rafael Pimentel Maia. Usamos regressão logística e um modelo de riscos competitivos em tempo discreto para entender como o desempenho no primeiro ano, as notas do vestibular e o perfil socioeconômico se relacionam com a evasão nos cursos de exatas. O trabalho ficou entre os 20 premiados com o Mérito Científico no XXX Congresso de Iniciação Científica da Unicamp.
+
+[2021 a 2022]{.quando} [Projeto na FAPESP](https://bv.fapesp.br/pt/bolsas/197956/estudo-do-desempenho-em-disciplinas-de-primeiro-ano-e-o-impacto-na-evasao-e-no-tempo-de-permanencia-/)
+:::
+
+::::
+
+:::: {.faixa .secao}
+
+## Trajetória {#trajetoria}
+
+::: {.trajetoria}
+
+Em andamento
+: **Mestrado em Estatística**
+: IMECC, Unicamp
+
+Desde 2023
+: **Estatístico na Comvest**
+: Coordenação de Pesquisa da Comissão Permanente para os Vestibulares da Unicamp
+
+2019 a 2022
+: **Bacharelado em Estatística**
+: Unicamp. Em 2022, fui representante discente do curso na Comissão de Graduação.
+
+2016 a 2018
+: **Ensino médio integrado ao técnico em Informática**
+: ETEC Bento Quirino, Campinas
+
+:::
+
+### Apresentações
+
+::: {.trajetoria}
+
+2025
+: **Modelagem espaço-temporal bayesiana do risco de roubo de celulares nos municípios de São Paulo utilizando INLA: estimação e predição**
+: Pôster, I Congresso do IMECC, Campinas
+
+2024
+: **Dia a dia e mercado de trabalho do estatístico**
+: Palestra convidada, Semana da Estatística da Unicamp, Campinas
+
+2022
+: **Estudo do desempenho em disciplinas de primeiro ano e o impacto na evasão e no tempo de permanência de estudantes dos cursos de exatas da Unicamp**
+: Pôster, XXX Congresso de Iniciação Científica da Unicamp, Campinas
+
+2022
+: **Estudo do desempenho em disciplinas de primeiro ano e o impacto na evasão e no tempo de permanência de estudantes dos cursos de exatas da Unicamp**
+: Pôster, 24º Simpósio Nacional de Probabilidade e Estatística (SINAPE), Gramado
+
+2018
+: **Helpet**
+: Pôster, VI Mostra de Ciências e Tecnologia Instituto 3M, Sumaré
+
+2018
+: **MarketGarden**
+: Pôster, BENTOTEC, Campinas
+
+2017
+: **SmartOrganizer**
+: Pôster, BENTOTEC, Campinas
+
+2016
+: **Estacionamento Inteligente**
+: Pôster, BENTOTEC, Campinas
+
+:::
+
+::::
+
+:::: {.faixa .secao}
+
+## Artigos recentes {#artigos}
+
+::: {#recentes}
+:::
+
+[Todos os artigos](artigos/index.qmd){.botao}
+
+::::
+
+```{=html}
+<script>
+// As categorias de um artigo aberto a partir daqui apontam para esta página; a lista filtrável fica em Artigos.
+if (location.hash.startsWith("#category=")) location.replace("artigos/index.html" + location.hash);
+</script>
+```

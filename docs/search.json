@@ -1,30 +1,247 @@
 [
   {
-    "objectID": "posts/welcome/index.html",
-    "href": "posts/welcome/index.html",
-    "title": "Welcome To My Blog",
+    "objectID": "artigos/index.html",
+    "href": "artigos/index.html",
+    "title": "Artigos",
     "section": "",
-    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+    "text": "Fé e ciência: estudar e anunciar as obras do Senhor\n\n\n\nteologia\n\nfé e ciência\n\n\n\nFazer ciência e anunciar o evangelho de forma criativa e acolhedora. Texto da oficina que conduzi em parceria com a ABC².\n\n\n\n\n\n31 de ago. de 2024\n\n7 min\n\n\n\n\n\n\nVocê é aquilo que ama: práticas, liturgias e a formação do desejo\n\n\n\nteologia\n\nleituras\n\n\n\nUm estudo dos capítulos 2 e 3 de Desejando o Reino, de James K. A. Smith, sobre práticas tênues e densas e as liturgias seculares.\n\n\n\n\n\n27 de mai. de 2023\n\n7 min\n\n\n\n\n\n\nO que acompanha a variação do voto em Minas Gerais entre 2018 e 2022\n\n\n\nestatística espacial\n\neleições\n\n\n\nModelos espaciais para a mudança na votação de Bolsonaro entre dois segundos turnos, nos 853 municípios do estado.\n\n\n\n\n\n6 de dez. de 2022\n\n9 min\n\n\n\n\n\n\nPrimeiro ano, evasão e tempo de permanência nos cursos de exatas da Unicamp\n\n\n\nanálise de sobrevivência\n\neducação\n\n\n\nComo o desempenho nas disciplinas do primeiro ano se relaciona com evadir, concluir e quanto tempo isso leva, em 25 cursos.\n\n\n\n\n\n10 de set. de 2022\n\n9 min\n\n\n\n\nSem itens correspondentes"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "scripts",
+    "objectID": "artigos/evasao-tempo-permanencia/index.html",
+    "href": "artigos/evasao-tempo-permanencia/index.html",
+    "title": "Primeiro ano, evasão e tempo de permanência nos cursos de exatas da Unicamp",
     "section": "",
-    "text": "No matching items"
+    "text": "Todo estudante que entra na universidade sai dela em algum momento, formado ou não. Este artigo trata das duas perguntas que vêm daí: por qual das portas ele sai e quanto tempo leva. O interesse principal está no primeiro ano: o que o desempenho nas primeiras disciplinas diz sobre o resto do percurso?\nO texto é baseado no pôster que preparei com o Prof. Rafael Pimentel Maia para o 26º SINAPE (Gramado, setembro de 2026), a partir da minha iniciação científica, financiada pela FAPESP (processo 2021/06544-9) e concluída em setembro de 2022."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this blog"
+    "objectID": "artigos/evasao-tempo-permanencia/index.html#dados",
+    "href": "artigos/evasao-tempo-permanencia/index.html#dados",
+    "title": "Primeiro ano, evasão e tempo de permanência nos cursos de exatas da Unicamp",
+    "section": "Dados",
+    "text": "Dados\nOs dados vêm da Comvest, que organiza o vestibular, e da Diretoria Acadêmica (DAC) da Unicamp. Eles reúnem as respostas ao questionário socioeconômico da inscrição, as notas do vestibular, o histórico escolar e a situação do vínculo de cada estudante.\nA análise considera quem ingressou entre 2012 e 2018 em 25 cursos das áreas de exatas, engenharias e tecnológicas. Fiquei com o primeiro ingresso de cada pessoa e retirei quem deixou em branco alguma das perguntas do questionário usadas como critério, o que resulta em 9.790 estudantes. No fim do acompanhamento, no primeiro semestre de 2022, 4.380 tinham concluído o curso, 2.871 tinham evadido e 2.539 ainda não tinham um desfecho.\nEvasão é o encerramento do vínculo com o curso de ingresso sem a conclusão, exceto por óbito. Trocar de curso dentro da própria Unicamp, portanto, também conta como evasão.\nA medida central de desempenho é a taxa de aprovação no primeiro ano: o número de disciplinas com aprovação dividido pelo total de aprovações, reprovações e desistências naquele ano."
   },
   {
-    "objectID": "posts/post-with-code/index.html",
-    "href": "posts/post-with-code/index.html",
-    "title": "Post With Code",
+    "objectID": "artigos/evasao-tempo-permanencia/index.html#métodos",
+    "href": "artigos/evasao-tempo-permanencia/index.html#métodos",
+    "title": "Primeiro ano, evasão e tempo de permanência nos cursos de exatas da Unicamp",
+    "section": "Métodos",
+    "text": "Métodos\n\nRiscos competitivos em tempo discreto\nConcluir e evadir são riscos competitivos: quem passa por um não passa mais pelo outro. Como a permanência é contada em semestres, o tempo \\(T\\) é discreto. Para o desfecho \\(J=j\\), com \\(j=1\\) para conclusão e \\(j=2\\) para evasão, o risco no semestre \\(t\\) é\n\\[\n\\lambda_{j}(t\\mid\\vec{x})=P(T=t,\\,J=j\\mid T\\geq t,\\,\\vec{x}),\n\\]\nisto é, a probabilidade de o desfecho \\(j\\) ocorrer no semestre \\(t\\) para quem chegou até ele. Usei um modelo logito multinomial, em que a categoria de referência é continuar no curso:\n\\[\n\\lambda_{j}(t\\mid\\vec{x})=\\frac{\\exp(\\gamma_{jt}+\\vec{\\beta}_{j}^{\\,\\prime}\\vec{x})}{1+\\sum_{k=1}^{2}\\exp(\\gamma_{kt}+\\vec{\\beta}_{k}^{\\,\\prime}\\vec{x})}.\n\\]\nO termo \\(\\gamma_{jt}\\) é o risco de base, livre em cada semestre, e \\(\\vec{\\beta}_{j}\\) mede a associação das covariáveis com o desfecho \\(j\\). Ajustei um modelo para cada curso, porque cada um tem duração e dinâmica próprias.\nO acompanhamento de cada curso vai até 1,5 vez o tempo previsto no currículo. Quem passou desse limite foi censurado nele.\n\n\nSeleção de variáveis\nTodos os modelos incluem o semestre e o ano de ingresso. As demais variáveis entraram uma a uma, enquanto reduziam o BIC. Entre as candidatas estavam sexo, idade, etnia, local de residência, tipo e setor do ensino médio, renda familiar, ocupação e escolaridade da mãe, notas do vestibular, taxa de aprovação e proporção de disciplinas obrigatórias no primeiro ano. Avaliei o ajuste pelos resíduos de Cox-Snell.\n\n\nO que as curvas mostram\nSão dois tipos de curva, que respondem a perguntas diferentes:\n\nA incidência acumulada, \\(F_{j}(t)=P(T\\leq t,\\,J=j)\\), é a proporção de ingressantes que já teve o desfecho \\(j\\) até o semestre \\(t\\). Aqui ela é estimada diretamente dos dados, sem covariáveis.\nA sobrevivência de cada risco, \\(S_{j}(t\\mid\\vec{x})=\\exp\\{-\\sum_{s\\leq t}\\lambda_{j}(s\\mid\\vec{x})\\}\\), resume a intensidade de um risco isolado. Ela não é a proporção de estudantes que escapa do desfecho, porque ignora quem já saiu pela outra porta. Serve para comparar perfis.\n\nO tempo mediano é o semestre em que \\(S_{j}\\) está mais perto de 0,5."
+  },
+  {
+    "objectID": "artigos/evasao-tempo-permanencia/index.html#resultados",
+    "href": "artigos/evasao-tempo-permanencia/index.html#resultados",
+    "title": "Primeiro ano, evasão e tempo de permanência nos cursos de exatas da Unicamp",
+    "section": "Resultados",
+    "text": "Resultados\n\nQuem é aprovado no primeiro ano\nA Figura 1 cruza a situação nas disciplinas do primeiro ano com cinco características, por análise de correspondência. Em todos os painéis, o primeiro eixo, que concentra de 88% a 99% da variação, separa a aprovação (à esquerda) das reprovações e da desistência (à direita).\n\n\n\n\n\n\n\nFigura 1: Análise de correspondência entre a situação nas disciplinas do primeiro ano (vermelho) e o perfil do estudante (azul). Ap.: aprovação; Rp.: reprovação, por nota ou por frequência; SM: salários mínimos; E.M.: ensino médio; (I): integral; (N): noturno.\n\n\n\n\nDo lado da aprovação estão os mais jovens, as maiores rendas e quem não veio da escola pública. Do outro lado estão os ingressantes mais velhos, pretos, pardos e indígenas, quem veio da escola pública e as menores rendas. Entre os cursos, boa parte das engenharias fica à esquerda, enquanto as licenciaturas noturnas e os cursos de Saneamento Ambiental ficam à direita, na direção da desistência e da reprovação por frequência. Estatística e Engenharia de Alimentos (N) se aproximam mais da reprovação por nota.\n\n\nUm curso de perto: Ciência da Computação\nA Figura 2 mostra as curvas de \\(S_{j}\\) para quatro taxas de aprovação. Elas valem para ingressantes de 2016 que só cursaram disciplinas obrigatórias no primeiro ano.\n\n\n\n\n\n\n\nFigura 2: Curvas de sobrevivência estimadas para Ciência da Computação (N), por taxa de aprovação no primeiro ano. As barras verticais marcam o tempo mediano; no semestre 15, o último observado, indicam que a mediana não foi atingida.\n\n\n\n\nCom 25% de aprovação, o risco de evasão domina e o tempo mediano até ela é de 5 semestres. Com 75%, a ordem se inverte: a evasão não chega à mediana e a conclusão chega no 13º semestre. Com 100%, a conclusão se adianta para o 11º.\n\n\nTempo mediano em dezesseis cursos\nA Figura 3 repete o exercício para 16 cursos e para toda a faixa de taxas de aprovação. Os pontos no teto de cada painel devem ser lidos como “não atingido”: a curva não chegou a 0,5 dentro do período observado.\n\n\n\n\n\n\n\nFigura 3: Tempo mediano, em semestres, até a conclusão (azul) e até a evasão (vermelho), por taxa de aprovação no primeiro ano. Nos seis últimos painéis, o tipo de linha separa os valores da outra variável escolhida para aquele curso. PAAIS é o programa de ação afirmativa da Unicamp, que dava bônus no vestibular.\n\n\n\n\nO desenho se repete. Conforme a aprovação aumenta, a evasão fica mais distante até deixar de atingir a mediana, e a conclusão fica mais próxima. O que muda é onde isso acontece. Em Engenharia Química (I), a mediana da evasão só é atingida com até 10% de aprovação. Em Física: Licenciatura (N), ela é atingida em toda a faixa: mesmo com aprovação total, a estimativa é de 11 semestres. Em Saneamento Ambiental (I), a conclusão não atinge a mediana com taxa nenhuma.\nNos seis cursos com uma variável a mais, para uma mesma taxa de aprovação:\n\nem Engenharia Mecânica (I), a evasão é mais tardia entre quem veio da escola pública;\nem Matemática: Licenciatura (N), ela é mais tardia entre quem usou o PAAIS;\nem Engenharia de Manufatura (I), ela é mais tardia entre os homens, e a conclusão é mais rápida entre as mulheres;\nem Engenharia de Alimentos (N), Análise e Desenvolvimento de Sistemas (N) e Estatística (I), ela é mais precoce entre quem teve nota mais alta em geografia, nos dois primeiros, ou em matemática, no último.\n\nO último resultado parece estranho. Uma explicação possível é que quem foi bem no vestibular e mal no primeiro ano tenha mais facilidade para prestar outro vestibular e trocar de curso, mas estes dados não permitem testá-la.\n\n\nQuantos evadem e quantos concluem\nAs curvas anteriores comparam perfis. A Figura 4 mostra o que de fato aconteceu em cada curso.\n\n\n\n\n\n\n\nFigura 4: Incidência acumulada de conclusão (azul) e de evasão (vermelho), por semestre. As escalas mudam de um painel para outro.\n\n\n\n\nA evasão se acumula desde o início, e a conclusão só aparece perto do tempo previsto no currículo. As diferenças entre cursos são grandes. Em Engenharia Química (N), a incidência chega a 83% de conclusão e 12% de evasão. Em Física: Licenciatura (N), é quase o inverso: 12% de conclusão e 81% de evasão. Em Estatística (I), o meu curso, os dois desfechos terminam próximos, com 47% e 44%.\n\n\nO que entrou nos modelos\nA taxa de aprovação foi selecionada nos 25 cursos, sempre com o mesmo sinal: quanto maior, maior o risco de concluir e menor o de evadir. A proporção de disciplinas obrigatórias entrou em 17. Fora essas duas, só seis cursos incluíram outra variável, e renda e etnia não entraram em nenhum."
+  },
+  {
+    "objectID": "artigos/evasao-tempo-permanencia/index.html#discussão",
+    "href": "artigos/evasao-tempo-permanencia/index.html#discussão",
+    "title": "Primeiro ano, evasão e tempo de permanência nos cursos de exatas da Unicamp",
+    "section": "Discussão",
+    "text": "Discussão\nO desempenho no primeiro ano está associado à evasão e ao tempo de permanência em todos os cursos analisados: quanto menor a taxa de aprovação, maior e mais rápida a evasão. Alguns cuidados ajudam a não ler mais do que isso.\nÉ associação, não efeito. Parte da relação pode correr no sentido contrário: quem já decidiu sair deixa de frequentar as aulas e reprova. Um quarto das evasões ocorreu até o segundo semestre, quando o desempenho do primeiro ano e a própria saída são quase o mesmo acontecimento. Por isso, a taxa de aprovação serve melhor como sinal de alerta do que como explicação.\nRenda e etnia fora dos modelos não significa que não importem. A Figura 1 mostra que elas estão associadas ao desempenho. Depois que a taxa de aprovação entra no modelo, elas acrescentam pouco, o que é compatível com uma influência que passa pelo próprio desempenho.\nO ajuste não é igual em todos os cursos. Os resíduos de Cox-Snell foram adequados na maior parte dos modelos, mas não em todos.\nNa prática, a informação necessária para perceber o risco aparece cedo. Ao fim do primeiro ano, a universidade já conhece a única variável que entrou em todos os modelos, a tempo de agir."
+  },
+  {
+    "objectID": "artigos/evasao-tempo-permanencia/index.html#referências",
+    "href": "artigos/evasao-tempo-permanencia/index.html#referências",
+    "title": "Primeiro ano, evasão e tempo de permanência nos cursos de exatas da Unicamp",
+    "section": "Referências",
+    "text": "Referências\nColosimo, E. A.; Giolo, S. R. (2006). Análise de sobrevivência aplicada. São Paulo: Edgard Blücher.\nKalbfleisch, J. D.; Prentice, R. L. (2002). The statistical analysis of failure time data. 2. ed. Hoboken: John Wiley & Sons.\nTutz, G.; Schmid, M. (2016). Modeling discrete time-to-event data. Cham: Springer. doi:10.1007/978-3-319-28158-2"
+  },
+  {
+    "objectID": "artigos/desejando-o-reino/index.html",
+    "href": "artigos/desejando-o-reino/index.html",
+    "title": "Você é aquilo que ama: práticas, liturgias e a formação do desejo",
     "section": "",
-    "text": "This is a post with executable code."
+    "text": "Este texto vem de um estudo que conduzi na Associação Brasileira de Cristãos na Ciência (ABC²), em 27 de maio de 2023, sobre os capítulos 2 e 3 de Desejando o Reino, de James K. A. Smith. O tema do encontro foi a formação do amor em contexto: a caracterização de práticas tênues e densas e a exegese cultural de liturgias seculares."
+  },
+  {
+    "objectID": "artigos/desejando-o-reino/index.html#o-livro",
+    "href": "artigos/desejando-o-reino/index.html#o-livro",
+    "title": "Você é aquilo que ama: práticas, liturgias e a formação do desejo",
+    "section": "O livro",
+    "text": "O livro\nDesejando o Reino é o primeiro livro da série Liturgias Culturais. Os outros são Imaginando o Reino: a dinâmica do culto e Aguardando o Rei: reformando a teologia. A edição brasileira é de 2018.\nO objetivo do autor é transmitir a estudantes uma concepção de como deveria ser um ensino autêntico e integralmente cristão (p. 9). Ele também gostaria que o livro contribuísse para a discussão sobre a forma da adoração nas comunidades locais (p. 9). O convite é para rever a educação como um projeto de formação, e não só de informação (p. 18).\nO público principal são estudantes e professores. Depois vêm pastores, ministros que atuam nos campi universitários, líderes de adoração e, em geral, os responsáveis pela forma da adoração nas igrejas. O contexto universitário é o mais citado."
+  },
+  {
+    "objectID": "artigos/desejando-o-reino/index.html#algumas-definições",
+    "href": "artigos/desejando-o-reino/index.html#algumas-definições",
+    "title": "Você é aquilo que ama: práticas, liturgias e a formação do desejo",
+    "section": "Algumas definições",
+    "text": "Algumas definições\nLiturgias são práticas formativas, pedagogias do desejo: rituais que moldam e formam o coração.1\nInstituição litúrgica é um conglomerado de práticas, o contexto em que existem liturgias. O shopping e a família são exemplos.\nDuas observações ajudam na leitura. Adoração, desejo e amor são palavras que se confundem um pouco no texto, assim como ritual, prática, liturgia e pedagogia. E as liturgias estão presentes em todos os lugares, sem que nenhuma delas seja neutra.\n\n\n\n\n\n\nFigura 1: Toda liturgia é uma prática, e toda prática é um ritual, mas o contrário não vale. Redesenhado a partir da Figura 4 de Desejando o Reino."
+  },
+  {
+    "objectID": "artigos/desejando-o-reino/index.html#as-ideias-chave",
+    "href": "artigos/desejando-o-reino/index.html#as-ideias-chave",
+    "title": "Você é aquilo que ama: práticas, liturgias e a formação do desejo",
+    "section": "As ideias-chave",
+    "text": "As ideias-chave\nO discipulado está sendo entendido e praticado de forma equivocada: muita informação, pouca prática. É como se fôssemos apenas “coisas pensantes”. O culto com slides e o formato das aulas nas universidades são exemplos.\nVocê não é aquilo que pensa, pois nem tudo o que pensa coloca em prática. Também não somos somente o mal que praticamos. A proposta de Smith é outra: você é aquilo que ama, pois está voltado para aquilo que deseja. Isso está de acordo com a ideia anterior.\nDaí vem uma questão importante para o discipulado: conhecemos para adorar ou adoramos antes de conhecer?2 A resposta é que amamos antes de conhecer."
+  },
+  {
+    "objectID": "artigos/desejando-o-reino/index.html#capítulo-2-práticas-tênues-e-densas",
+    "href": "artigos/desejando-o-reino/index.html#capítulo-2-práticas-tênues-e-densas",
+    "title": "Você é aquilo que ama: práticas, liturgias e a formação do desejo",
+    "section": "Capítulo 2: práticas tênues e densas",
+    "text": "Capítulo 2: práticas tênues e densas\nO capítulo retoma a crítica ao modelo atual de discipulado, caracteriza as práticas em tênues e densas e trata de formação, deformação e contraformação.\n\nA crítica\nEstamos em meio a diversas instituições litúrgicas, e nenhuma delas é neutra. Portanto, nosso desejo está o tempo todo sendo formado, inclusive por instituições seculares. O marketing das empresas de consumo, de alimentos ou de entretenimento, é um exemplo.\nO problema é que a igreja responde a essa formação do desejo com ideias.\nFora da igreja acontece algo parecido. O maço de cigarro traz imagens e avisos sobre as doenças que o produto causa; a placa na avenida informa que o limite é de 50 km/h. São dois casos em que se responde a um hábito com informação.\nDentro da igreja, os exemplos são a falta de engajamento na missão, a rotina devocional de oração e leitura, o adultério, a violência. E quais são as respostas da igreja? Fóruns, palestras e congressos.\n\n\nA proposta\nHá ainda um outro problema, que é uma ideia de Agostinho: podemos até amar as coisas certas, mas frequentemente as colocamos na ordem errada.\nEm Você é aquilo que ama, Smith usa uma imagem atribuída a Saint-Exupéry, o autor de O pequeno príncipe: para construir um navio, mais do que mandar as pessoas juntarem madeira, é preciso ensiná-las a desejar o oceano.\nIndo direto ao ponto, trata-se de reordenar e formular desejos. Algumas coisas temos que abandonar; outras, priorizar em outra ordem.\n\n\nCaracterizando as práticas\nSe temos que reordenar nossos desejos e somos aquilo que amamos, então caracterizar o impacto das práticas na nossa formação parece uma boa ideia. Sabendo como as coisas que fazemos nos formam, fica mais fácil saber o que abandonar e o que mudar de prioridade. A categorização é esta:\n\nPráticas tênues (leves, rasas, corriqueiras) são meios para outros fins e têm impacto moderado sobre nossa identidade. Exemplo: escovar os dentes.\nPráticas densas têm impacto grande sobre nossa identidade. Exemplo: frequentar uma igreja.\n\n\n\nÉ uma prática densa ou tênue?\nNo estudo, discutimos cinco casos. Deixo-os aqui como perguntas, do jeito que foram apresentados.\n\nLavar louça. Uma pessoa comum, que mora sozinha e trabalha, não tem problemas exóticos e está satisfeita com a vida. Ela lava a louça sem consumir nenhum conteúdo audiovisual enquanto isso.\nCortar o cabelo. Uma pessoa sem problemas financeiros nem psicológicos, satisfeita com a vida. Ela faz questão de cortar o cabelo somente no segundo dia da fase crescente da lua, e em um cabeleireiro caro.\nIr ao cinema. Uma pessoa que mora sozinha, não conversa muito com os pais e tem problemas financeiros sérios, mas consegue dar seus pulos quando falta dinheiro, de modo lícito ou não. Com muita frequência, ela assiste a um filme no shopping, na poltrona VIP e comendo pipoca.\nJogar videogame. Um homem empregado, com boa condição financeira, que mora com a esposa e os dois filhos pequenos. Assim que chega do trabalho, cumprimenta rapidamente a família e já liga o videogame para desestressar.\nVer documentários. Uma criança de 10 anos, com pais casados e boa condição financeira. Ela não aparenta ter dificuldades na escola e interage naturalmente com outras crianças. Com frequência, assiste a documentários sobre serial killers, pois tem acesso às plataformas de streaming dos pais.\n\n\n\nUm gradiente\nNa verdade, é complicado caracterizar as práticas. O próprio autor reconhece que uma prática pode pender mais para um lado do que para o outro. É um gradiente. Os exemplos dele são assistir a um jornal à noite (tênue) e ouvir o rádio na rodovia (densa).\nE, seguindo a lógica de que as instituições litúrgicas não são neutras, não existem práticas puramente tênues.\nA ideia, no fundo, é colocar em prática o que Jesus disse: conhecemos as árvores pelos frutos."
+  },
+  {
+    "objectID": "artigos/desejando-o-reino/index.html#capítulo-3-exegese-cultural",
+    "href": "artigos/desejando-o-reino/index.html#capítulo-3-exegese-cultural",
+    "title": "Você é aquilo que ama: práticas, liturgias e a formação do desejo",
+    "section": "Capítulo 3: exegese cultural",
+    "text": "Capítulo 3: exegese cultural\nAgora que sabemos caracterizar as práticas, podemos analisar tudo em contexto e perceber o papel das instituições litúrgicas na formação. O capítulo faz a exegese cultural de três situações: o shopping, o “entretenimento militar” e a universidade.\nO termo vem do estudo de textos. A hermenêutica reúne as regras e boas práticas de interpretação; a exegese é a análise e a interpretação do texto. Na exegese cultural, o que se lê é a cultura.\nIsso pede uma mudança de paradigma. Em vez de perguntar apenas qual é a ideia que determinada instituição passa, perguntamos:\n\nQue tipo de pessoa alguém se torna depois do contato com essa instituição?\nQuais são as práticas densas desse contexto, e qual é a consequência delas em quem as pratica?\nQuais são as instituições litúrgicas envolvidas?"
+  },
+  {
+    "objectID": "artigos/desejando-o-reino/index.html#referências",
+    "href": "artigos/desejando-o-reino/index.html#referências",
+    "title": "Você é aquilo que ama: práticas, liturgias e a formação do desejo",
+    "section": "Referências",
+    "text": "Referências\nSmith, J. K. A. (2018). Desejando o Reino. Original: Desiring the Kingdom: Worship, Worldview, and Cultural Formation (Baker Academic, 2009).\nSmith, J. K. A. Você é aquilo que ama. Original: You Are What You Love."
+  },
+  {
+    "objectID": "artigos/desejando-o-reino/index.html#footnotes",
+    "href": "artigos/desejando-o-reino/index.html#footnotes",
+    "title": "Você é aquilo que ama: práticas, liturgias e a formação do desejo",
+    "section": "Notas de rodapé",
+    "text": "Notas de rodapé\n\n\nEsta última formulação tirei de Você é aquilo que ama, do mesmo autor.↩︎\nA pergunta lembra a de Agostinho no início das Confissões: o que vem primeiro, conhecer a Deus ou invocá-lo?↩︎"
+  },
+  {
+    "objectID": "index.html#pesquisa",
+    "href": "index.html#pesquisa",
+    "title": "Rafael Ribeiro",
+    "section": "Pesquisa",
+    "text": "Pesquisa\n\nEvasão e tempo de permanência na Unicamp\nIniciação científica com bolsa FAPESP, orientada pelo Prof. Rafael Pimentel Maia. Usamos regressão logística e um modelo de riscos competitivos em tempo discreto para entender como o desempenho no primeiro ano, as notas do vestibular e o perfil socioeconômico se relacionam com a evasão nos cursos de exatas. O trabalho ficou entre os 20 premiados com o Mérito Científico no XXX Congresso de Iniciação Científica da Unicamp.\n2021 a 2022 Projeto na FAPESP"
+  },
+  {
+    "objectID": "index.html#trajetoria",
+    "href": "index.html#trajetoria",
+    "title": "Rafael Ribeiro",
+    "section": "Trajetória",
+    "text": "Trajetória\n\n\nEm andamento\n\nMestrado em Estatística\n\n\nIMECC, Unicamp\n\nDesde 2023\n\nEstatístico na Comvest\n\n\nCoordenação de Pesquisa da Comissão Permanente para os Vestibulares da Unicamp\n\n2019 a 2022\n\nBacharelado em Estatística\n\n\nUnicamp. Em 2022, fui representante discente do curso na Comissão de Graduação.\n\n2016 a 2018\n\nEnsino médio integrado ao técnico em Informática\n\n\nETEC Bento Quirino, Campinas\n\n\n\n\nApresentações\n\n\n2025\n\nModelagem espaço-temporal bayesiana do risco de roubo de celulares nos municípios de São Paulo utilizando INLA: estimação e predição\n\n\nPôster, I Congresso do IMECC, Campinas\n\n2024\n\nDia a dia e mercado de trabalho do estatístico\n\n\nPalestra convidada, Semana da Estatística da Unicamp, Campinas\n\n2022\n\nEstudo do desempenho em disciplinas de primeiro ano e o impacto na evasão e no tempo de permanência de estudantes dos cursos de exatas da Unicamp\n\n\nPôster, XXX Congresso de Iniciação Científica da Unicamp, Campinas\n\n2022\n\nEstudo do desempenho em disciplinas de primeiro ano e o impacto na evasão e no tempo de permanência de estudantes dos cursos de exatas da Unicamp\n\n\nPôster, 24º Simpósio Nacional de Probabilidade e Estatística (SINAPE), Gramado\n\n2018\n\nHelpet\n\n\nPôster, VI Mostra de Ciências e Tecnologia Instituto 3M, Sumaré\n\n2018\n\nMarketGarden\n\n\nPôster, BENTOTEC, Campinas\n\n2017\n\nSmartOrganizer\n\n\nPôster, BENTOTEC, Campinas\n\n2016\n\nEstacionamento Inteligente\n\n\nPôster, BENTOTEC, Campinas"
+  },
+  {
+    "objectID": "index.html#artigos",
+    "href": "index.html#artigos",
+    "title": "Rafael Ribeiro",
+    "section": "Artigos recentes",
+    "text": "Artigos recentes\n\n\n\n\n\nFé e ciência: estudar e anunciar as obras do Senhor\n\n\nFazer ciência e anunciar o evangelho de forma criativa e acolhedora. Texto da oficina que conduzi em parceria com a ABC².\n\n\n\n\n\n31 de ago. de 2024\n\n\n\n\n\n\n\nVocê é aquilo que ama: práticas, liturgias e a formação do desejo\n\n\nUm estudo dos capítulos 2 e 3 de Desejando o Reino, de James K. A. Smith, sobre práticas tênues e densas e as liturgias seculares.\n\n\n\n\n\n27 de mai. de 2023\n\n\n\n\n\n\n\nO que acompanha a variação do voto em Minas Gerais entre 2018 e 2022\n\n\nModelos espaciais para a mudança na votação de Bolsonaro entre dois segundos turnos, nos 853 municípios do estado.\n\n\n\n\n\n6 de dez. de 2022\n\n\n\n\n\nSem itens correspondentes\n\nTodos os artigos"
+  },
+  {
+    "objectID": "artigos/eleicoes-minas-gerais/index.html",
+    "href": "artigos/eleicoes-minas-gerais/index.html",
+    "title": "O que acompanha a variação do voto em Minas Gerais entre 2018 e 2022",
+    "section": "",
+    "text": "Entre o segundo turno de 2018 e o de 2022, a votação de Jair Bolsonaro mudou de forma desigual em Minas Gerais: cresceu em alguns municípios e encolheu em outros. Este artigo pergunta quais características socioeconômicas dos municípios acompanham essa mudança.\nO texto vem do meu trabalho final de Geoestatística (ME907, IMECC/Unicamp), apresentado em dezembro de 2022. Em 2026, revisei o projeto e corrigi um erro na junção das bases de dados, que atribuía a parte dos municípios os dados de outros. Os resultados abaixo são os da versão corrigida."
+  },
+  {
+    "objectID": "artigos/eleicoes-minas-gerais/index.html#dados",
+    "href": "artigos/eleicoes-minas-gerais/index.html#dados",
+    "title": "O que acompanha a variação do voto em Minas Gerais entre 2018 e 2022",
+    "section": "Dados",
+    "text": "Dados\nA unidade de análise é o município, e todos os 853 de Minas Gerais entram. Os votos vêm do Tribunal Superior Eleitoral. As características dos municípios são estas:\n\nIDHM (2010), o índice de desenvolvimento humano municipal;\nsaneamento básico (2010), a porcentagem da população com esgotamento sanitário adequado;\nescolarização (2010), a porcentagem de crianças de 6 a 14 anos na escola;\nmortalidade infantil (2020), em óbitos por mil nascidos vivos;\nsalário médio mensal dos trabalhadores formais, em salários mínimos;\nauxílio emergencial, o valor acumulado por habitante;\ncrimes violentos registrados entre janeiro de 2018 e setembro de 2022, por mil habitantes.\n\nAs cinco primeiras são do IBGE, a sexta é do Portal da Transparência e a última, da Secretaria de Justiça e Segurança Pública de Minas Gerais. A população estimada de 2021 serve para calcular as taxas por habitante.\n\nA variável resposta\nPara cada município, a resposta é o saldo de votos de Bolsonaro em proporção do total de votos de 2018, incluindo brancos e nulos:\n\\[\ny=\\frac{\\text{Total}_{2018}+(\\text{Bolsonaro}_{2022}-\\text{Bolsonaro}_{2018})}{\\text{Total}_{2018}}\n\\]\nSe \\(y=1\\), ele teve o mesmo número de votos nas duas eleições. Se \\(y=1{,}05\\), ganhou votos equivalentes a 5% do total de 2018."
+  },
+  {
+    "objectID": "artigos/eleicoes-minas-gerais/index.html#o-que-aconteceu-nas-urnas",
+    "href": "artigos/eleicoes-minas-gerais/index.html#o-que-aconteceu-nas-urnas",
+    "title": "O que acompanha a variação do voto em Minas Gerais entre 2018 e 2022",
+    "section": "O que aconteceu nas urnas",
+    "text": "O que aconteceu nas urnas\n\n\n\nTabela 1: Votos para presidente no segundo turno em Minas Gerais.\n\n\n\n\n\n\n\n\n\n\n\nSegundo turno\nBolsonaro\nAdversário\nMunicípios vencidos por Bolsonaro\n\n\n\n\n2018 (Haddad)\n6.100.107\n4.382.952\n445\n\n\n2022 (Lula)\n6.141.310\n6.190.960\n289\n\n\n\n\n\n\n\n\n\n\n\n\n\nFigura 1: Candidato mais votado no segundo turno em cada município.\n\n\n\n\nHá um aparente paradoxo aqui. Bolsonaro venceu em 156 municípios a menos, mas ganhou votos em 593, perdeu em 258 e repetiu a votação em 2. A explicação é que o total de votos também cresceu, cerca de 7% no estado, e a maior parte desse crescimento foi para o adversário. Em proporção dos votos válidos, Bolsonaro passou de 58,2% para 49,8% no estado e recuou em 769 municípios.\nPor isso, “ganhar votos” neste artigo quer dizer ter mais votos em número absoluto, e não ter uma fatia maior do eleitorado.\n\n\n\n\n\n\n\nFigura 2: Variável resposta. Azul: Bolsonaro teve mais votos em 2022 do que em 2018; vermelho: teve menos.\n\n\n\n\nA Figura 2 já mostra o padrão mais importante dos dados: as cores vêm em manchas. Os ganhos se concentram no norte e no noroeste, e as perdas aparecem mais no sul e em partes do centro. Nos 119 municípios mais ao norte (acima de 17° S), ele ganhou votos em 98%, embora partisse de uma votação baixa: em média, menos de um terço dos votos válidos em 2018. Nos 230 mais ao sul (abaixo de 21° S), ganhou em 44%."
+  },
+  {
+    "objectID": "artigos/eleicoes-minas-gerais/index.html#as-características-dos-municípios",
+    "href": "artigos/eleicoes-minas-gerais/index.html#as-características-dos-municípios",
+    "title": "O que acompanha a variação do voto em Minas Gerais entre 2018 e 2022",
+    "section": "As características dos municípios",
+    "text": "As características dos municípios\n\n\n\n\n\n\n\nFigura 3: Características dos municípios.\n\n\n\n\nAs covariáveis também têm geografia, e algumas andam juntas. A correlação entre IDHM e saneamento é 0,64; entre IDHM e auxílio emergencial, −0,52. O escalonamento multidimensional da Figura 4 resume isso: a primeira coordenada separa municípios com IDHM, saneamento e salário maiores daqueles com mais auxílio emergencial por pessoa.\n\n\n\n\n\n\n\nFigura 4: Escalonamento multidimensional clássico dos municípios, com a distância euclidiana entre as sete covariáveis padronizadas. As setas mostram a correlação de cada covariável com as coordenadas."
+  },
+  {
+    "objectID": "artigos/eleicoes-minas-gerais/index.html#dependência-espacial",
+    "href": "artigos/eleicoes-minas-gerais/index.html#dependência-espacial",
+    "title": "O que acompanha a variação do voto em Minas Gerais entre 2018 e 2022",
+    "section": "Dependência espacial",
+    "text": "Dependência espacial\nPara medir o quanto vizinhos se parecem, é preciso dizer quem é vizinho de quem. Considerei vizinhos os municípios que compartilham fronteira, o que dá uma matriz \\(\\mathbf{W}\\) com \\(w_{ij}=1\\) para vizinhos e 0 nos demais casos.\n\n\n\n\n\n\n\nFigura 5: Estrutura de vizinhança: cada segmento liga dois municípios que compartilham fronteira.\n\n\n\n\nO I de Moran mede a correlação entre cada município e seus vizinhos. Para a variável resposta, ele vale 0,418, quando o esperado sem dependência seria −0,001 (\\(z=20{,}7\\); \\(p&lt;0{,}001\\)). Municípios vizinhos tiveram variações parecidas. Uma regressão comum, que trata as observações como independentes, não é adequada."
+  },
+  {
+    "objectID": "artigos/eleicoes-minas-gerais/index.html#modelos",
+    "href": "artigos/eleicoes-minas-gerais/index.html#modelos",
+    "title": "O que acompanha a variação do voto em Minas Gerais entre 2018 e 2022",
+    "section": "Modelos",
+    "text": "Modelos\nComparei a regressão linear com três formas de incluir o espaço. Nos dois primeiros modelos, a dependência está na covariância dos erros:\nCAR (autorregressivo condicional):\n\\[\n\\mathbf{y}\\sim N\\left(\\mathbf{X}\\boldsymbol\\beta,\\;\\sigma^{2}(\\mathbf{I}-\\lambda\\mathbf{W})^{-1}\\right)\n\\]\nSAR (autorregressivo simultâneo):\n\\[\n\\mathbf{y}\\sim N\\left(\\mathbf{X}\\boldsymbol\\beta,\\;\\sigma^{2}\\left[(\\mathbf{I}-\\lambda\\mathbf{W})^\\top(\\mathbf{I}-\\lambda\\mathbf{W})\\right]^{-1}\\right)\n\\]\nNo terceiro, o CAR Gama, a resposta tem distribuição Gama com ligação logarítmica, e o espaço entra como um efeito aleatório de cada município.\nA resposta é um pouco assimétrica, então ajustei o CAR e o SAR também com a transformação de Box-Cox (estimativa de −2,01; usei −2). As covariáveis foram padronizadas, para que os efeitos sejam comparáveis entre si.\n\n\n\nTabela 2: Comparação dos modelos. O AIC está sempre na escala da resposta original.\n\n\n\n\n\nModelo\nParâmetro espacial\nAIC\nΔAIC\n\n\n\n\nCAR Box-Cox\n0,143\n−3.347,7\n0,0\n\n\nCAR Gama\n0,144\n−3.338,8\n8,9\n\n\nSAR Box-Cox\n0,098\n−3.335,6\n12,0\n\n\nCAR\n0,143\n−3.326,8\n20,8\n\n\nSAR\n0,099\n−3.314,5\n33,2\n\n\nLinear\n–\n−3.114,9\n232,7\n\n\n\n\n\n\nQualquer modelo espacial é muito melhor que o linear. No CAR, o parâmetro espacial está perto do maior valor possível, 0,146, sinal de uma dependência muito forte.\n\nDiagnóstico\nDescontada a correlação que cada modelo prevê, os resíduos dos modelos espaciais não têm mais dependência: o I de Moran fica entre −0,03 e 0,00, com valores-p acima de 0,16. No modelo linear, ele continua em 0,36.\nA normalidade, por outro lado, é rejeitada em todos. A Figura 6 mostra que o desvio está nas caudas, mais pesadas que as da normal. Com 853 municípios, o impacto sobre os testes dos coeficientes tende a ser pequeno.\n\n\n\n\n\n\n\nFigura 6: Resíduos dos modelos CAR, já sem a correlação espacial prevista: contra os valores ajustados (acima) e contra os quantis da normal (abaixo)."
+  },
+  {
+    "objectID": "artigos/eleicoes-minas-gerais/index.html#resultados",
+    "href": "artigos/eleicoes-minas-gerais/index.html#resultados",
+    "title": "O que acompanha a variação do voto em Minas Gerais entre 2018 e 2022",
+    "section": "Resultados",
+    "text": "Resultados\nUso o CAR sem transformação para interpretar, porque seus coeficientes estão na escala original. As conclusões são as mesmas nos cinco modelos espaciais, como mostra a Figura 7.\n\n\n\n\n\n\n\nFigura 7: Associação de cada covariável com a resposta, por modelo, com intervalos de confiança de 95%. Nos modelos com Box-Cox, o valor é aproximado.\n\n\n\n\n\n\n\nTabela 3: Modelo CAR. O efeito é a diferença esperada na resposta, em pontos percentuais (p.p.) do total de votos de 2018, para um desvio padrão a mais na covariável. A primeira linha é a variação esperada com todas as covariáveis na média.\n\n\n\n\n\n\n\n\n\n\n\n\nCovariável\n1 desvio padrão\nEfeito (p.p.)\nIC 95%\nValor-p\n\n\n\n\nMunicípio médio\n–\n2,30\n[1,79; 2,82]\n&lt;0,001\n\n\nSaneamento básico\n25,70\n−0,84\n[−1,19; −0,50]\n&lt;0,001\n\n\nIDHM\n0,05\n−0,46\n[−0,86; −0,06]\n0,026\n\n\nEscolarização de 6 a 14 anos\n1,69\n−0,13\n[−0,37; 0,11]\n0,302\n\n\nCrimes por mil habitantes\n4,22\n−0,07\n[−0,39; 0,26]\n0,684\n\n\nMortalidade infantil\n14,00\n0,08\n[−0,14; 0,30]\n0,462\n\n\nSalário médio mensal\n0,37\n0,33\n[0,06; 0,59]\n0,015\n\n\nAuxílio emergencial por pessoa\n278,57\n0,36\n[0,07; 0,65]\n0,016\n\n\n\n\n\n\nNo município médio, Bolsonaro teve um ganho de 2,3 p.p. Um efeito negativo, portanto, significa ganhar menos, e não necessariamente perder.\n\nAssociados a um ganho menor: saneamento básico, a associação mais forte, com −0,84 p.p. a cada 26 p.p. de cobertura; e IDHM, com −0,46 p.p.\nAssociados a um ganho maior: auxílio emergencial por pessoa, com +0,36 p.p., e salário médio, com +0,33 p.p.\nSem evidência de associação: crimes, escolarização e mortalidade infantil.\n\nIgnorar o espaço mudaria a conclusão. No modelo linear, a escolarização pareceria significativa; nos espaciais, deixa de ser."
+  },
+  {
+    "objectID": "artigos/eleicoes-minas-gerais/index.html#limitações",
+    "href": "artigos/eleicoes-minas-gerais/index.html#limitações",
+    "title": "O que acompanha a variação do voto em Minas Gerais entre 2018 e 2022",
+    "section": "Limitações",
+    "text": "Limitações\nOs efeitos são pequenos. No modelo linear, as sete covariáveis juntas explicam 14% da variação entre os municípios.\nSó o saneamento tem evidência forte. IDHM, salário e auxílio têm valores-p entre 0,01 e 0,05 e não resistiriam a uma correção para sete testes.\nA resposta conta votos, não preferência. Ela cresce também onde mais gente foi votar. Uma associação com a resposta pode refletir o comparecimento ou o tamanho do eleitorado, e não só a escolha entre os candidatos.\nSão associações entre municípios. Elas não mostram causa nem dizem como cada eleitor votou. Que o ganho tenha sido maior onde houve mais auxílio por pessoa, por exemplo, não significa que quem recebeu o auxílio mudou o voto.\nFalta algo regional. A dependência espacial muito forte sugere fatores que o modelo não inclui. Além disso, as covariáveis são de anos diferentes, de 2010 a 2022."
+  },
+  {
+    "objectID": "artigos/eleicoes-minas-gerais/index.html#conclusão",
+    "href": "artigos/eleicoes-minas-gerais/index.html#conclusão",
+    "title": "O que acompanha a variação do voto em Minas Gerais entre 2018 e 2022",
+    "section": "Conclusão",
+    "text": "Conclusão\nA variação do voto em Minas teve, antes de tudo, uma cara regional: a média dos municípios vizinhos acompanha 38% da variação, contra os 14% explicados pelas características socioeconômicas que analisei. Entre elas, o saneamento básico é a que mais se destaca, com ganhos menores de Bolsonaro onde a cobertura é maior. Por que isso acontece, estes dados não respondem."
+  },
+  {
+    "objectID": "artigos/eleicoes-minas-gerais/index.html#fontes-dos-dados",
+    "href": "artigos/eleicoes-minas-gerais/index.html#fontes-dos-dados",
+    "title": "O que acompanha a variação do voto em Minas Gerais entre 2018 e 2022",
+    "section": "Fontes dos dados",
+    "text": "Fontes dos dados\n\nTribunal Superior Eleitoral: votação por seção, 2018 e 2022\nIBGE: Cidades, panorama de Minas Gerais e malha municipal de 2021\nPortal da Transparência: benefícios ao cidadão\nSecretaria de Justiça e Segurança Pública de Minas Gerais: dados abertos"
+  },
+  {
+    "objectID": "artigos/fe-e-ciencia/index.html",
+    "href": "artigos/fe-e-ciencia/index.html",
+    "title": "Fé e ciência: estudar e anunciar as obras do Senhor",
+    "section": "",
+    "text": "Este texto vem da Oficina Fé e Ciência, que conduzi em 31 de agosto de 2024 em parceria com a Associação Brasileira de Cristãos na Ciência (ABC²). O subtítulo da oficina era “fazer ciência e anunciar o evangelho de forma criativa e acolhedora”."
+  },
+  {
+    "objectID": "artigos/fe-e-ciencia/index.html#motivação",
+    "href": "artigos/fe-e-ciencia/index.html#motivação",
+    "title": "Fé e ciência: estudar e anunciar as obras do Senhor",
+    "section": "Motivação",
+    "text": "Motivação\n\nGrandes são as obras do Senhor e dignas de estudo para quem as ama. (Salmo 111.2)\n\nQuem ama as obras do Senhor as estuda. Essas obras têm a ver com a natureza, mas também com a beleza de sua Palavra. A cruz é uma grande obra do Senhor. Se o que acontece na natureza e o significado da cruz não despertam a sua curiosidade, isso é uma evidência de imaturidade na fé.\nPorém, há mais um aspecto em estudar as obras do Senhor.\nEm 1 Coríntios 14, Paulo diz que o dom de profecia é superior ao de línguas. Quem fala em línguas fala para Deus, ninguém o entende, e edifica a si mesmo. Se a palavra não é compreensível, é como falar ao vento (v. 2, 4 e 9). Não vou me apegar ao que é o dom de línguas. O ponto é que os dons, quando empregados de forma inadequada, não edificam a igreja; e edificar a si mesmo é vaidade.\nJá quem profetiza fala para as pessoas: edifica, exorta e consola (v. 3). Edificar a igreja tem a ver com exortar, consolar e ensinar.\nPortanto, estudar as obras do Senhor também tem a ver com a comunicação clara de seus feitos. Assim o nome dele é glorificado. Ficam, então, duas questões:\n\nestudar as obras do Senhor;\nanunciar as obras do Senhor."
+  },
+  {
+    "objectID": "artigos/fe-e-ciencia/index.html#estudar",
+    "href": "artigos/fe-e-ciencia/index.html#estudar",
+    "title": "Fé e ciência: estudar e anunciar as obras do Senhor",
+    "section": "Estudar",
+    "text": "Estudar\nEstudar as obras do Senhor é estudar sua Palavra e estudar suas obras na natureza. Há uma forma antiga de separar essas duas coisas, em dois andares.1\n\n\nGraça, o nível superior\nDeus, o Criador; o céu e as coisas celestes; a alma humana; a unidade\n\n\nNatureza, o nível inferior\nA criação; o corpo humano; o visível\n\n\nQuando estudadas sozinhas, elas nos conduzem a alguns problemas. A separação passa a ser esta:\n\n\nFé\nDeus, Jesus, ressurreição; o não racional\n\n\nCiência\nDeterminismo, física; o racional\n\n\nO resultado é um Jesus imaginário, uma ressurreição relativizada e uma ciência sem esperança.\nEntão parece que a solução é fazer as duas coisas juntas. Há dois caminhos que logo vêm à mente: colocar o texto bíblico à prova pelo método científico, ou submeter a ciência à fé, de modo que toda a ciência deva confirmar todo o texto bíblico.\nNa primeira tentativa já aparece o conflito. De um lado, Gênesis 1 e 2: Deus criou o mundo em 7 dias. Do outro, fósseis de 230 milhões de anos.\n\nAfinal, de que ciência estamos falando?\nPara Karl Popper, algo é científico se é falseável, e é falseável se posso propor um experimento para refutar a hipótese. Isso tem uma implicação: não sabemos se algo é verdadeiro, somente que não temos evidência para dizer que é falso.\nO passo a passo fica assim:\n\nobservar algum evento;\nter alguma hipótese sobre ele e estabelecer pressupostos;\nverificar se a hipótese é válida testar a hipótese da forma que estiver ao meu alcance.\n\n\n\nExemplo 1: o chuveiro\n\nEvento: o chuveiro não esquenta.\nHipótese: o chuveiro queimou.\nPressuposto: não caiu a energia da rua.\nExperimentos: observar o disjuntor da casa; observar a resistência.\n\nOu seja, no mais ordinário do dia a dia estamos fazendo ciência.\n\n\nExemplo 2: o cigarro\n\nEvento: pessoas que fumam têm mais incidência de câncer de pulmão.\nHipótese: fumar aumenta o risco de câncer.\nPressuposto: os dados que temos são de boa qualidade.\nExperimento: ?\n\nO experimento que deveria ser proposto é altamente antiético. Porém, pela quantidade de evidências já levantadas ao redor dele, é muito improvável encontrar alguma que refute a hipótese. Aqui, a questão da falseabilidade é um pouco flexibilizada.\n\n\nExemplo 3: a desigualdade\n\nEvento: pobreza e desigualdade.\nHipótese: políticas públicas com benefícios à classe mais pobre diminuem a desigualdade e a pobreza.\nPressuposto: depende.\nExperimento: ?\n\nComo no caso do câncer, não é tão simples estabelecer um experimento objetivo. Mas as ciências humanas também têm caráter científico. E a teologia?\n\n\nExemplo 4: a oração\n\nEvento: em Mateus 7.7-8, Jesus diz que quem pede recebe, quem busca encontra e a quem bate a porta será aberta.\nHipótese: se eu orar pedindo, o Senhor vai conceder.\nPressuposto: a tradução é boa, o texto não foi alterado ao longo do tempo etc.\nExperimento: ?\n\nEm João 14.13-14, Jesus promete fazer o que pedirmos em seu nome, a fim de que o Pai seja glorificado no Filho. Isso dá evidência de que a minha hipótese é uma meia verdade.\n\n\nExemplo 5: a criação\n\nEvento: Gênesis 1 e 2: Deus criou o mundo em 7 dias.\nHipótese: as catalogações de fósseis estão erradas.\nPressuposto: a tradução é boa, o texto não foi alterado ao longo do tempo, Gênesis é um relato etc.\nExperimento: ?\n\nGênesis é mais parecido com uma poesia do que com um relato, e o texto da criação é semelhante à construção de um templo. No sétimo dia, tendo terminado a obra, Deus descansou, e por isso abençoou e santificou esse dia (Gênesis 2.2-3). Me parece que Deus não teve a intenção de escrever os primeiros capítulos de Gênesis como um artigo científico.\n\n\nFechando\nAgora temos dicas de como estudar as obras do Senhor. A partir dos exemplos, diria que estudá-las com criatividade tem a ver com honestidade teológica e científica, e curiosidade.\nEntão, agora que temos o conteúdo, é só falar sobre ele, certo?"
+  },
+  {
+    "objectID": "artigos/fe-e-ciencia/index.html#anunciar",
+    "href": "artigos/fe-e-ciencia/index.html#anunciar",
+    "title": "Fé e ciência: estudar e anunciar as obras do Senhor",
+    "section": "Anunciar",
+    "text": "Anunciar\nLembrando do dom de línguas: se não houver quem interprete, é somente para edificação própria. Ninguém entende nossos jargões crentes, e as pessoas não têm a mesma experiência que nós com Deus.\nE quem é o próximo? É seu colega de turma, de trabalho, de pesquisa ou de laboratório. São seus familiares. É o seu próximo, seja ele cristão ou não, porque pregar o evangelho para cristãos também é importante.\nPara anunciar a ele, duas coisas ajudam: entender as filosofias do meio e as experiências pessoais.\n\nFilosofias do meio\nCom todo o desenvolvimento tecnológico e científico e a autonomia da ciência, os dois andares mudaram:\n\n\nO que era a Graça\nDeus, liberdade, amor\n\n\nNatureza\nFísica, determinismo\n\n\nO texto bíblico já adiantava o que aconteceria. Eclesiastes 3.11 diz que Deus pôs a eternidade no coração do homem, sem que este consiga compreender a obra de Deus do começo ao fim. A racionalidade sozinha leva ao desespero.\nExiste uma barreira entre o andar superior e o inferior. Porém, para essa filosofia, a forma de conhecer o andar superior não é pelas Escrituras. E, como não há uma autoridade nele, eu escolho a minha.\nÀs vezes, o que é prazeroso é o que me leva ao andar superior e me justifica: o trabalho, ou ter o máximo de experiências. Outras vezes, é o que não é racional: a poesia, a arte contemporânea. Não sou contra essas coisas, mas contra colocá-las como um fim último.\nA filosofia do meio é individualista. Falar do evangelho é ofensivo, e abrir mão do que é meu não faz sentido: “isso é a sua verdade, não é a minha”. Nós também estamos sujeitos a isso. “Por que deveria frequentar a igreja? Posso ler a Palavra sozinho.”\n\n\nExperiências pessoais\nAs pessoas são de uma forma dependendo também do lugar e do tempo. O que conhecemos do outro está profundamente ligado às nossas experiências pessoais e às nossas experiências com ele. Um trauma do próximo muda a forma como nos relacionamos com ele, e um trauma em nós também.\nSão inúmeros os fatores que cada um carrega em sua própria experiência: a família, os amigos, a formação, a experiência com a igreja.\nPor isso, anunciar a Palavra com clareza, além de conhecer a matéria, tem a ver com ser curioso pelo outro, e curioso sobre como podemos servi-lo."
+  },
+  {
+    "objectID": "artigos/fe-e-ciencia/index.html#por-fim",
+    "href": "artigos/fe-e-ciencia/index.html#por-fim",
+    "title": "Fé e ciência: estudar e anunciar as obras do Senhor",
+    "section": "Por fim",
+    "text": "Por fim\nIndependentemente do momento do seu relacionamento com Deus, o Senhor faz a cada dia um novo convite, e ele é fiel à sua promessa. Em Apocalipse 3.20, Jesus está à porta e bate; se alguém ouvir a sua voz e abrir, ele entrará e os dois cearão juntos. E Provérbios 2.4-5 promete que quem buscar a sabedoria como quem busca um tesouro escondido achará o conhecimento de Deus."
+  },
+  {
+    "objectID": "artigos/fe-e-ciencia/index.html#referência",
+    "href": "artigos/fe-e-ciencia/index.html#referência",
+    "title": "Fé e ciência: estudar e anunciar as obras do Senhor",
+    "section": "Referência",
+    "text": "Referência\nSchaeffer, F. A morte da razão. Original: Escape from Reason."
+  },
+  {
+    "objectID": "artigos/fe-e-ciencia/index.html#footnotes",
+    "href": "artigos/fe-e-ciencia/index.html#footnotes",
+    "title": "Fé e ciência: estudar e anunciar as obras do Senhor",
+    "section": "Notas de rodapé",
+    "text": "Notas de rodapé\n\n\nO esquema dos dois andares é de Francis Schaeffer, em A morte da razão.↩︎"
   }
 ]

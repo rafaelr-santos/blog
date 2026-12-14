@@ -1,0 +1,104 @@
+---
+title: "Você é aquilo que ama: práticas, liturgias e a formação do desejo"
+description: "Um estudo dos capítulos 2 e 3 de Desejando o Reino, de James K. A. Smith, sobre práticas tênues e densas e as liturgias seculares."
+date: "2023-05-27"
+categories: [teologia, leituras]
+image: rituais-praticas-liturgias.svg
+---
+
+Este texto vem de um estudo que conduzi na Associação Brasileira de Cristãos na Ciência (ABC²), em 27 de maio de 2023, sobre os capítulos 2 e 3 de *Desejando o Reino*, de James K. A. Smith. O tema do encontro foi a formação do amor em contexto: a caracterização de práticas tênues e densas e a exegese cultural de liturgias seculares.
+
+## O livro
+
+*Desejando o Reino* é o primeiro livro da série Liturgias Culturais. Os outros são *Imaginando o Reino: a dinâmica do culto* e *Aguardando o Rei: reformando a teologia*. A edição brasileira é de 2018.
+
+O objetivo do autor é transmitir a estudantes uma concepção de como deveria ser um ensino autêntico e integralmente cristão (p. 9). Ele também gostaria que o livro contribuísse para a discussão sobre a forma da adoração nas comunidades locais (p. 9). O convite é para rever a educação como um projeto de formação, e não só de informação (p. 18).
+
+O público principal são estudantes e professores. Depois vêm pastores, ministros que atuam nos *campi* universitários, líderes de adoração e, em geral, os responsáveis pela forma da adoração nas igrejas. O contexto universitário é o mais citado.
+
+## Algumas definições
+
+**Liturgias** são práticas formativas, pedagogias do desejo: rituais que moldam e formam o coração.^[Esta última formulação tirei de *Você é aquilo que ama*, do mesmo autor.]
+
+**Instituição litúrgica** é um conglomerado de práticas, o contexto em que existem liturgias. O shopping e a família são exemplos.
+
+Duas observações ajudam na leitura. *Adoração*, *desejo* e *amor* são palavras que se confundem um pouco no texto, assim como *ritual*, *prática*, *liturgia* e *pedagogia*. E as liturgias estão presentes em todos os lugares, sem que nenhuma delas seja neutra.
+
+![Toda liturgia é uma prática, e toda prática é um ritual, mas o contrário não vale. Redesenhado a partir da Figura 4 de *Desejando o Reino*.](rituais-praticas-liturgias.svg){#fig-liturgias fig-alt="Três elipses, uma dentro da outra: rituais por fora, práticas no meio e liturgias no centro."}
+
+## As ideias-chave
+
+**O discipulado está sendo entendido e praticado de forma equivocada: muita informação, pouca prática.** É como se fôssemos apenas "coisas pensantes". O culto com slides e o formato das aulas nas universidades são exemplos.
+
+**Você não é aquilo que pensa**, pois nem tudo o que pensa coloca em prática. Também não somos somente o mal que praticamos. A proposta de Smith é outra: você é aquilo que ama, pois está voltado para aquilo que deseja. Isso está de acordo com a ideia anterior.
+
+Daí vem uma questão importante para o discipulado: conhecemos para adorar ou adoramos antes de conhecer?^[A pergunta lembra a de Agostinho no início das *Confissões*: o que vem primeiro, conhecer a Deus ou invocá-lo?] A resposta é que **amamos antes de conhecer**.
+
+## Capítulo 2: práticas tênues e densas
+
+O capítulo retoma a crítica ao modelo atual de discipulado, caracteriza as práticas em tênues e densas e trata de formação, deformação e contraformação.
+
+### A crítica
+
+Estamos em meio a diversas instituições litúrgicas, e nenhuma delas é neutra. Portanto, nosso desejo está o tempo todo sendo formado, inclusive por instituições seculares. O marketing das empresas de consumo, de alimentos ou de entretenimento, é um exemplo.
+
+O problema é que **a igreja responde a essa formação do desejo com ideias**.
+
+Fora da igreja acontece algo parecido. O maço de cigarro traz imagens e avisos sobre as doenças que o produto causa; a placa na avenida informa que o limite é de 50 km/h. São dois casos em que se responde a um hábito com informação.
+
+Dentro da igreja, os exemplos são a falta de engajamento na missão, a rotina devocional de oração e leitura, o adultério, a violência. E quais são as respostas da igreja? Fóruns, palestras e congressos.
+
+### A proposta
+
+Há ainda um outro problema, que é uma ideia de Agostinho: podemos até amar as coisas certas, mas frequentemente as colocamos na ordem errada.
+
+Em *Você é aquilo que ama*, Smith usa uma imagem atribuída a Saint-Exupéry, o autor de *O pequeno príncipe*: para construir um navio, mais do que mandar as pessoas juntarem madeira, é preciso ensiná-las a desejar o oceano.
+
+Indo direto ao ponto, trata-se de **reordenar e formular desejos**. Algumas coisas temos que abandonar; outras, priorizar em outra ordem.
+
+### Caracterizando as práticas
+
+Se temos que reordenar nossos desejos e somos aquilo que amamos, então caracterizar o impacto das práticas na nossa formação parece uma boa ideia. Sabendo como as coisas que fazemos nos formam, fica mais fácil saber o que abandonar e o que mudar de prioridade. A categorização é esta:
+
+- **Práticas tênues** (leves, rasas, corriqueiras) são meios para outros fins e têm impacto moderado sobre nossa identidade. Exemplo: escovar os dentes.
+- **Práticas densas** têm impacto grande sobre nossa identidade. Exemplo: frequentar uma igreja.
+
+### É uma prática densa ou tênue?
+
+No estudo, discutimos cinco casos. Deixo-os aqui como perguntas, do jeito que foram apresentados.
+
+1. **Lavar louça.** Uma pessoa comum, que mora sozinha e trabalha, não tem problemas exóticos e está satisfeita com a vida. Ela lava a louça sem consumir nenhum conteúdo audiovisual enquanto isso.
+
+2. **Cortar o cabelo.** Uma pessoa sem problemas financeiros nem psicológicos, satisfeita com a vida. Ela faz questão de cortar o cabelo somente no segundo dia da fase crescente da lua, e em um cabeleireiro caro.
+
+3. **Ir ao cinema.** Uma pessoa que mora sozinha, não conversa muito com os pais e tem problemas financeiros sérios, mas consegue dar seus pulos quando falta dinheiro, de modo lícito ou não. Com muita frequência, ela assiste a um filme no shopping, na poltrona VIP e comendo pipoca.
+
+4. **Jogar videogame.** Um homem empregado, com boa condição financeira, que mora com a esposa e os dois filhos pequenos. Assim que chega do trabalho, cumprimenta rapidamente a família e já liga o videogame para desestressar.
+
+5. **Ver documentários.** Uma criança de 10 anos, com pais casados e boa condição financeira. Ela não aparenta ter dificuldades na escola e interage naturalmente com outras crianças. Com frequência, assiste a documentários sobre *serial killers*, pois tem acesso às plataformas de streaming dos pais.
+
+### Um gradiente
+
+Na verdade, é complicado caracterizar as práticas. O próprio autor reconhece que uma prática pode pender mais para um lado do que para o outro. É um gradiente. Os exemplos dele são assistir a um jornal à noite (tênue) e ouvir o rádio na rodovia (densa).
+
+E, seguindo a lógica de que as instituições litúrgicas não são neutras, **não existem práticas puramente tênues**.
+
+A ideia, no fundo, é colocar em prática o que Jesus disse: conhecemos as árvores pelos frutos.
+
+## Capítulo 3: exegese cultural
+
+Agora que sabemos caracterizar as práticas, podemos analisar tudo em contexto e perceber o papel das instituições litúrgicas na formação. O capítulo faz a exegese cultural de três situações: o shopping, o "entretenimento militar" e a universidade.
+
+O termo vem do estudo de textos. A *hermenêutica* reúne as regras e boas práticas de interpretação; a *exegese* é a análise e a interpretação do texto. Na exegese cultural, o que se lê é a cultura.
+
+Isso pede uma mudança de paradigma. Em vez de perguntar apenas **qual é a ideia que determinada instituição passa**, perguntamos:
+
+- Que tipo de pessoa alguém se torna depois do contato com essa instituição?
+- Quais são as práticas densas desse contexto, e qual é a consequência delas em quem as pratica?
+- Quais são as instituições litúrgicas envolvidas?
+
+## Referências
+
+Smith, J. K. A. (2018). *Desejando o Reino*. Original: *Desiring the Kingdom: Worship, Worldview, and Cultural Formation* (Baker Academic, 2009).
+
+Smith, J. K. A. *Você é aquilo que ama*. Original: *You Are What You Love*.
